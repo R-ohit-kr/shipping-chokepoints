@@ -164,7 +164,7 @@ shipping-chokepoints/
 │   └── 02_views.sql               9 analysis views with window functions
 ├── outputs/
 │   ├── charts/                    PNG charts
-│   ├── sql_results/               every SQL view saved as CSV
+│   ├── sql_results/               every SQL view saved as CSV (see its README; big files have a preview)
 │   └── *.csv, findings.md         analysis results
 └── dashboard/
     ├── shipping_chokepoints.pbip  the Power BI report: open this in Power BI Desktop

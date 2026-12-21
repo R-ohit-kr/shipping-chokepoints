@@ -30,6 +30,18 @@ VIEWS = {"v_baseline": None,
          "v_country_loss_rank": None,
          "v_recovery_days": None,
          "v_chokepoint_monthly": None}
+PREVIEW_OVER, PREVIEW_ROWS = 400_000, 100   # bytes, rows
+
+
+def readable_recovery(df):
+    """For the CSV only: a route with no lasting recovery has no recovery date, so say so in the
+    empty cells instead of leaving them blank. The view itself keeps NULLs, which the analysis
+    and Power BI read as numbers and dates."""
+    df = df.copy()
+    gone = df["recovery_date"].isna()
+    df["recovery_days"] = df["recovery_days"].astype("Int64").astype(object)
+    df.loc[gone, ["recovery_date", "recovery_days"]] = "not recovered"
+    return df
 
 
 def main():
@@ -59,7 +71,14 @@ def main():
         t0 = time.time()
         q = f"SELECT * FROM {v}" + (f" WHERE {where}" if where else "")
         df = pd.read_sql(q, con)
+        if v == "v_recovery_days":
+            df = readable_recovery(df)
         df.to_csv(RESULTS / f"{v}.csv", index=False)
+        # GitHub only shows a CSV as a table under about 512 KB, so big views also get a
+        # 100-row preview that it can display.
+        if (RESULTS / f"{v}.csv").stat().st_size > PREVIEW_OVER:
+            (RESULTS / "preview").mkdir(exist_ok=True)
+            df.head(PREVIEW_ROWS).to_csv(RESULTS / "preview" / f"{v}_preview.csv", index=False)
         print(f"  view  {v:<26} {len(df):>9,} rows  ({time.time() - t0:.1f}s)")
 
     # 5. Test cell: no baseline should be zero or missing for a busy chokepoint
