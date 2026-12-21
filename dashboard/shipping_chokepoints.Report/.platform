@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "shipping_chokepoints"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7461881f-69d9-52ea-ada3-b7fef0bab3f8"
+  }
+}

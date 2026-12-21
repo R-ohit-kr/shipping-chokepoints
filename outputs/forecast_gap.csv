@@ -1,0 +1,5 @@
+event_id,event,chokepoint,days,holdout_mape_pct,forecast_ships,actual_ships,gap_ships,gap_ships_lo80,gap_ships_hi80,gap_pct,gap_tonnes_mn
+E2,Red Sea,Bab el-Mandeb Strait,365,11.1,28061,12290,15771,14266,17492,-56.2,814.8
+E2,Red Sea,Suez Canal,365,8.0,27740,14999,12741,10990,14722,-45.9,728.3
+E3,Panama,Panama Canal,365,6.3,11459,9280,2179,576,3949,-19.0,56.9
+E6,Hormuz,Strait of Hormuz,289,21.8,24763,1690,23073,4606,47826,-93.2,877.1

@@ -1,0 +1,96 @@
+/// Ships missing against the forecast.
+table forecast_gap
+	lineageTag: 3f60c68a-f900-5669-a811-43b54bb71200
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: 67849ad0-cc0c-5e8a-a424-ff1a01b5b2c1
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event
+		dataType: string
+		lineageTag: 1d45fa7a-3821-5570-9695-b2e71b7c4f81
+		summarizeBy: none
+		sourceColumn: event
+
+	column chokepoint
+		dataType: string
+		lineageTag: ff731bab-ee09-5c44-b012-59ab5b95cb30
+		summarizeBy: none
+		sourceColumn: chokepoint
+
+	column days
+		dataType: int64
+		formatString: 0
+		lineageTag: 53c2236c-4fcf-5ba2-af61-3f37eff2e0c8
+		summarizeBy: none
+		sourceColumn: days
+
+	column holdout_mape_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 12f09e01-38df-5509-b251-b7e24db69725
+		summarizeBy: none
+		sourceColumn: holdout_mape_pct
+
+	column forecast_ships
+		dataType: int64
+		formatString: 0
+		lineageTag: 768eb546-8dce-55ca-80ac-b56b586e1064
+		summarizeBy: sum
+		sourceColumn: forecast_ships
+
+	column actual_ships
+		dataType: int64
+		formatString: 0
+		lineageTag: c4ffca5f-2b76-5e3f-a581-8c7856052a5c
+		summarizeBy: sum
+		sourceColumn: actual_ships
+
+	column gap_ships
+		dataType: int64
+		formatString: 0
+		lineageTag: 49217bda-27d2-50f1-b7ff-8d6a328d47a3
+		summarizeBy: sum
+		sourceColumn: gap_ships
+
+	column gap_ships_lo80
+		dataType: int64
+		formatString: 0
+		lineageTag: 43d4ff54-e251-51b5-9c7c-d2bca5c2b3ad
+		summarizeBy: sum
+		sourceColumn: gap_ships_lo80
+
+	column gap_ships_hi80
+		dataType: int64
+		formatString: 0
+		lineageTag: fd554815-2048-5c05-85d8-a8eb8e72f271
+		summarizeBy: sum
+		sourceColumn: gap_ships_hi80
+
+	column gap_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 27c09c2d-8bac-5f5f-bc8a-cd67d679835b
+		summarizeBy: none
+		sourceColumn: gap_pct
+
+	column gap_tonnes_mn
+		dataType: double
+		lineageTag: d947e6fe-6aa8-5aa7-94dd-3ac8d77f8bb8
+		summarizeBy: sum
+		sourceColumn: gap_tonnes_mn
+
+	partition forecast_gap = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\forecast_gap.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event", "chokepoint", "days", "holdout_mape_pct", "forecast_ships", "actual_ships", "gap_ships", "gap_ships_lo80", "gap_ships_hi80", "gap_pct", "gap_tonnes_mn"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event", type text}, {"chokepoint", type text}, {"days", Int64.Type}, {"holdout_mape_pct", type number}, {"forecast_ships", Int64.Type}, {"actual_ships", Int64.Type}, {"gap_ships", Int64.Type}, {"gap_ships_lo80", Int64.Type}, {"gap_ships_hi80", Int64.Type}, {"gap_pct", type number}, {"gap_tonnes_mn", type number}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,2 @@
+pre_window,post_window,controls,suez_change_ships_per_day,suez_ci_low,suez_ci_high,cape_change_ships_per_day,cape_ci_low,cape_ci_high,rerouted_ships_per_day,post_days,rerouted_ships_total,detour_extra_days_assumed,extra_ship_days,avg_tonnes_per_suez_ship,extra_tonne_days_bn
+2023-06-15 to 2023-11-18,2024-01-01 to 2024-12-31,"Malacca Strait, Taiwan Strait, Korea Strait",-32.3,-34.6,-30.0,36.9,33.5,40.3,32.3,366,11810,10.0,118104,45671,5.4

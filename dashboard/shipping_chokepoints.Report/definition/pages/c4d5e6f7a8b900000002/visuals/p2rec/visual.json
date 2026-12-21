@@ -1,0 +1,138 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "p2rec",
+  "position": {
+    "x": 772,
+    "y": 82,
+    "z": 10000,
+    "height": 210,
+    "width": 492,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "recovery_days"
+                    }
+                  },
+                  "Property": "chokepoint_name"
+                }
+              },
+              "queryRef": "recovery_days.chokepoint_name",
+              "displayName": "Chokepoint"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "recovery_days"
+                    }
+                  },
+                  "Property": "worst_pct_28d"
+                }
+              },
+              "queryRef": "recovery_days.worst_pct_28d",
+              "displayName": "Worst %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "recovery_days"
+                    }
+                  },
+                  "Property": "latest_pct_28d"
+                }
+              },
+              "queryRef": "recovery_days.latest_pct_28d",
+              "displayName": "Now %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "recovery_days"
+                    }
+                  },
+                  "Property": "recovery_days"
+                }
+              },
+              "queryRef": "recovery_days.recovery_days",
+              "displayName": "Days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "recovery_days"
+                    }
+                  },
+                  "Property": "Result"
+                }
+              },
+              "queryRef": "recovery_days.Result",
+              "displayName": "Recovered?"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Did it recover?'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

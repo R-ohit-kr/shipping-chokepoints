@@ -1,0 +1,103 @@
+/// Recovery result per shock and chokepoint.
+table recovery_days
+	lineageTag: d12ceddd-7969-5d95-b49f-868b2c313eef
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: 1f0372b3-9cf7-52c1-8625-600f33840991
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event_short_name
+		dataType: string
+		lineageTag: 26047bae-3a81-5a46-96ea-151488d753ac
+		summarizeBy: none
+		sourceColumn: event_short_name
+
+	column chokepoint_id
+		dataType: string
+		isHidden
+		lineageTag: 6a06539a-509d-54dc-ad34-8fe83c4574a0
+		summarizeBy: none
+		sourceColumn: chokepoint_id
+
+	column chokepoint_name
+		dataType: string
+		lineageTag: 5e28eca2-a942-5d94-af3d-6230b0fb0cef
+		summarizeBy: none
+		sourceColumn: chokepoint_name
+
+	column start_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 23b7fb2f-1a85-5cc3-bdee-8cb3fb2a22f5
+		summarizeBy: none
+		sourceColumn: start_date
+
+	column worst_pct_28d
+		dataType: double
+		formatString: 0.0
+		lineageTag: 772deab2-aa21-55b1-bc55-dfff9258df72
+		summarizeBy: none
+		sourceColumn: worst_pct_28d
+
+	column worst_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: d30da639-8216-5d35-bf2c-e7f6fe49c919
+		summarizeBy: none
+		sourceColumn: worst_date
+
+	column recovery_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 2658cd6d-619f-53f0-9fb2-0f271fac24ee
+		summarizeBy: none
+		sourceColumn: recovery_date
+
+	column recovery_days
+		dataType: double
+		formatString: 0
+		lineageTag: 6228e0d2-b706-54fc-be2f-70d0113f61b8
+		summarizeBy: none
+		sourceColumn: recovery_days
+
+	column latest_pct_28d
+		dataType: double
+		formatString: 0.0
+		lineageTag: 94bb8b07-2d54-5aa2-b23d-36f0520d417e
+		summarizeBy: none
+		sourceColumn: latest_pct_28d
+
+	column last_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: b3c101ac-8ecb-5797-8500-b00da1371c2d
+		summarizeBy: none
+		sourceColumn: last_date
+
+	column status
+		dataType: string
+		lineageTag: 116a4ec8-86da-53e1-a9ce-26d8eb951ae0
+		summarizeBy: none
+		sourceColumn: status
+
+	column Result
+		dataType: string
+		lineageTag: 0015645d-6d25-5e36-b203-85b81f829302
+		summarizeBy: none
+		sourceColumn: Result
+
+	partition recovery_days = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\recovery_days.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event_short_name", "chokepoint_id", "chokepoint_name", "start_date", "worst_pct_28d", "worst_date", "recovery_date", "recovery_days", "latest_pct_28d", "last_date", "status"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event_short_name", type text}, {"chokepoint_id", type text}, {"chokepoint_name", type text}, {"start_date", type date}, {"worst_pct_28d", type number}, {"worst_date", type date}, {"recovery_date", type date}, {"recovery_days", type number}, {"latest_pct_28d", type number}, {"last_date", type date}, {"status", type text}}, "en-US"),
+				    WithResult = Table.AddColumn(Typed, "Result", each if Text.StartsWith([status], "not recovered") then "Not recovered" else if Text.Contains([status], "below again") then "Yes, now low again" else [status], type text)
+				in
+				    WithResult
+

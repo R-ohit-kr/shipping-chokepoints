@@ -1,0 +1,331 @@
+/// All report measures, in display folders.
+table _Measures
+	lineageTag: 08d1e633-5a9d-5adb-b21c-144b93f0990d
+
+	/// Ships passing.
+	measure Transits = SUM ( fact_chokepoint_daily[transits] )
+		formatString: #,0
+		displayFolder: Traffic
+		lineageTag: 61072b99-f7c2-5de8-b048-28b2ad10438e
+
+	/// Average of 2019 and 2022 for the same calendar days.
+	measure 'Baseline Transits' = SUM ( fact_chokepoint_daily[baseline_transits] )
+		formatString: #,0
+		displayFolder: Traffic
+		lineageTag: 05b360dd-a4fb-52ba-a450-82be3ddd39a2
+
+	/// How far traffic is above or below normal.
+	measure 'Transits vs Baseline %' = DIVIDE ( [Transits] - [Baseline Transits], [Baseline Transits] )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: 98cc827b-5ced-5276-9081-2dfbd6ece385
+
+	/// Days in the current filter.
+	measure 'Days in View' = COUNTROWS ( VALUES ( dim_date[date] ) )
+		formatString: #,0
+		displayFolder: Traffic
+		lineageTag: ab58bd53-a493-52c2-8343-f20bfc83d5fc
+
+	/// Average ships a day.
+	measure 'Ships per Day' = DIVIDE ( [Transits], [Days in View] )
+		formatString: #,0.0
+		displayFolder: Traffic
+		lineageTag: 5025c2a4-ca86-5f6c-99f8-1bcf1d7ebca1
+
+	/// Normal ships a day.
+	measure 'Baseline per Day' = DIVIDE ( [Baseline Transits], [Days in View] )
+		formatString: #,0.0
+		displayFolder: Traffic
+		lineageTag: 8b3cc080-4567-5499-b84e-a8bf7c10a26c
+
+	/// Estimated ship capacity, million tonnes.
+	measure 'Tonnes (Mn)' = SUM ( fact_chokepoint_daily[capacity_tonnes] ) / 1e6
+		formatString: #,0.0
+		displayFolder: Traffic
+		lineageTag: 646ab4e4-e957-5167-963c-28cdd6e31a47
+
+	/// Ships above or below normal.
+	measure 'Ships vs Baseline' = [Transits] - [Baseline Transits]
+		formatString: +#,0;-#,0;0
+		displayFolder: Traffic
+		lineageTag: 24a87515-f081-567f-93b9-2ca15d9dc8b2
+
+	/// Last day in the data.
+	measure 'Last Date' = CALCULATE ( MAX ( dim_date[date] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+		displayFolder: Traffic
+		lineageTag: 6b594abe-9c65-5f7a-89f5-4d31d465c86d
+
+	/// Latest 28 days against normal, whatever the date slicer says.
+	measure 'Transits vs Baseline % Last 28D' =
+			VAR d = [Last Date]
+			RETURN
+			    CALCULATE ( [Transits vs Baseline %], REMOVEFILTERS ( dim_date ), dim_date[date] > d - 28, dim_date[date] <= d )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: f1480f4a-b6d2-5839-9749-e62a29d771c7
+
+	/// Latest 28 days, only chokepoints with 20 or more ships a day in normal times.
+	measure 'Busy Chokepoint %' = IF ( CALCULATE ( [Baseline per Day], REMOVEFILTERS ( dim_date ) ) >= 20, [Transits vs Baseline % Last 28D] )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: 4310b255-d849-502d-b78b-10a6bc78a3f6
+
+	/// Red when more than 10% below normal, green when more than 10% above.
+	measure 'Status Colour' =
+			VAR p = [Transits vs Baseline % Last 28D]
+			RETURN
+			    SWITCH ( TRUE (), p < -0.1, "#D1383D", p > 0.1, "#1B8A6B", "#8A9BA8" )
+		displayFolder: Traffic
+		lineageTag: 4d3852e4-14f9-5873-8b25-33141270768b
+
+	/// 28 day trailing average against normal.
+	measure 'Transits vs Baseline % 28D Avg' = CALCULATE ( [Transits vs Baseline %], DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -28, DAY ) )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: 6f64fcc9-45bc-5164-9a6c-4eecb9f2e4e4
+
+	/// Start of the selected shock.
+	measure 'Event Start' = CALCULATE ( MIN ( dim_event[start_date] ), dim_event[study_anchor] = 1 )
+		formatString: dd mmm yyyy
+		displayFolder: Events
+		lineageTag: 54925046-fd0e-541b-ab26-cd4a082b5056
+
+	/// Traffic at the chokepoints the selected shock hit, 60 days before to 365 after.
+	measure 'Event Traffic vs Normal %' =
+			VAR s = [Event Start]
+			VAR d = MAX ( dim_date[date] )
+			VAR hit = CALCULATETABLE ( VALUES ( bridge_event_chokepoint[chokepoint_id] ), bridge_event_chokepoint[role] = "hit", dim_event[study_anchor] = 1 )
+			RETURN
+			    IF (
+			        d >= s - 60 && d <= s + 365,
+			        CALCULATE ( [Transits vs Baseline % 28D Avg], TREATAS ( hit, dim_chokepoint[chokepoint_id] ) )
+			    )
+		formatString: +0%;-0%;0%
+		displayFolder: Events
+		lineageTag: b5b747d8-84f9-5c97-8ed6-10cd3fa64310
+
+	/// Lowest 28 day average since the shock.
+	measure 'Worst 28 Days %' = DIVIDE ( MIN ( recovery_days[worst_pct_28d] ), 100 )
+		formatString: +0%;-0%;0%
+		displayFolder: Events
+		lineageTag: 01ccd9b0-5967-5c20-986c-79c21a45790e
+
+	/// Suez Canal.
+	measure 'Suez Ships per Day' = CALCULATE ( [Ships per Day], dim_chokepoint[chokepoint_id] = "chokepoint1" )
+		formatString: #,0.0
+		displayFolder: Rerouting
+		lineageTag: c9e62d8a-4225-5bfe-8f86-b3584d89c2df
+
+	/// Cape of Good Hope.
+	measure 'Cape Ships per Day' = CALCULATE ( [Ships per Day], dim_chokepoint[chokepoint_id] = "chokepoint7" )
+		formatString: #,0.0
+		displayFolder: Rerouting
+		lineageTag: ae347e1e-d850-528d-9a6d-deb9c193d137
+
+	/// Difference in differences estimate for 2024.
+	measure 'Rerouted per Day' = SUM ( rerouting_did[rerouted_ships_per_day] )
+		formatString: #,0
+		displayFolder: Rerouting
+		lineageTag: cb2d0ea0-2d72-5404-8e91-5cf8c1324dc2
+
+	/// Ships rerouted in 2024.
+	measure 'Rerouted Total' = SUM ( rerouting_did[rerouted_ships_total] )
+		formatString: #,0
+		displayFolder: Rerouting
+		lineageTag: 2ce1625e-bd5e-5a52-bd77-d44f73b33909
+
+	/// At the IMF figure of 10 extra days each.
+	measure 'Extra Ship-Days' = SUM ( rerouting_did[extra_ship_days] )
+		formatString: #,0
+		displayFolder: Rerouting
+		lineageTag: 7f5986ae-3b45-5f57-b116-b2127c83c21b
+
+	/// Port tonnes against the same months of 2019 and 2022.
+	measure 'Country Change (Mn t)' = DIVIDE ( SUM ( country_impact[change_tonnes] ), 1e6 )
+		formatString: +#,0.0;-#,0.0;0
+		displayFolder: Impact
+		lineageTag: 79313ac4-4ecf-5145-85a8-d0412531e87b
+
+	/// The ten countries that lost most.
+	measure 'Top 10 Country Loss (Mn t)' =
+			VAR r = RANKX ( ALLSELECTED ( country_impact[country_name] ), [Country Change (Mn t)],, ASC )
+			RETURN
+			    IF ( r <= 10, [Country Change (Mn t)] )
+		formatString: +#,0.0;-#,0.0;0
+		displayFolder: Impact
+		lineageTag: 11811f1e-923e-56f4-a48d-06ddfb3038b3
+
+	/// Port tonnes against the same months of 2019 and 2022.
+	measure 'Port Change (Mn t)' = DIVIDE ( SUM ( port_impact[change_tonnes] ), 1e6 )
+		formatString: +#,0.0;-#,0.0;0
+		displayFolder: Impact
+		lineageTag: 0b836ea5-b322-57ce-9747-6c9d06fdb4ee
+
+	/// The ten ports that lost most.
+	measure 'Top 10 Port Loss (Mn t)' =
+			VAR r = RANKX ( ALLSELECTED ( port_impact[port_name] ), [Port Change (Mn t)],, ASC )
+			RETURN
+			    IF ( r <= 10, [Port Change (Mn t)] )
+		formatString: +#,0.0;-#,0.0;0
+		displayFolder: Impact
+		lineageTag: f961d72a-0d45-50d6-a3a6-19ece20ab6da
+
+	/// Whether the country losses can be put down to the shock.
+	measure 'How to Read This' =
+			SWITCH (
+			    SELECTEDVALUE ( dim_event[short_name] ),
+			    "Hormuz", "Clear effect: the biggest losses are Gulf states behind the strait.",
+			    "Red Sea", "Take care: countries moved almost the same way in the Panama window, so these losses do not prove a Red Sea effect.",
+			    "Panama", "Take care: countries moved almost the same way in the Red Sea window, so these losses do not prove a drought effect.",
+			    "Pick one shock."
+			)
+		displayFolder: Impact
+		lineageTag: 39c2cd1c-d9bc-5927-9651-eb63e2027f4c
+
+	/// Ports in the group.
+	measure 'Port Count' = COUNTROWS ( port_clusters )
+		formatString: #,0
+		displayFolder: Impact
+		lineageTag: 8ea51955-bbfc-554c-8438-fa527afb40a6
+
+	/// Strait of Hormuz.
+	measure 'Hormuz Ships per Day' = CALCULATE ( [Ships per Day], dim_chokepoint[chokepoint_id] = "chokepoint6" )
+		formatString: #,0.0
+		displayFolder: Hormuz
+		lineageTag: 4e47eff4-4fe1-5e69-9a19-d0f895d44372
+
+	/// Average since the conflict began.
+	measure 'Hormuz Ships per Day since 1 Mar' = CALCULATE ( [Hormuz Ships per Day], REMOVEFILTERS ( dim_date ), dim_date[date] >= DATE ( 2026, 3, 1 ) )
+		formatString: #,0.0
+		displayFolder: Hormuz
+		lineageTag: 6eb62623-98a2-5fca-bda9-212ee28ada96
+
+	/// Average in 2025.
+	measure 'Hormuz Ships per Day 2025' = CALCULATE ( [Hormuz Ships per Day], REMOVEFILTERS ( dim_date ), dim_date[year] = 2025 )
+		formatString: #,0.0
+		displayFolder: Hormuz
+		lineageTag: 08af50de-cb8a-57d8-885a-8caba4da1568
+
+	/// Change against the 2025 average.
+	measure 'Hormuz vs 2025 %' = DIVIDE ( [Hormuz Ships per Day since 1 Mar], [Hormuz Ships per Day 2025] ) - 1
+		formatString: +0%;-0%;0%
+		displayFolder: Hormuz
+		lineageTag: b59c7b49-797e-570f-99b1-531a1572e399
+
+	/// Average Brent price.
+	measure 'Brent (USD)' = AVERAGE ( ref_brent_daily[brent_usd] )
+		formatString: #,0.0
+		displayFolder: Hormuz
+		lineageTag: d52e8638-a053-5f00-b440-0496c59d113e
+
+	/// Hormuz, latest 28 days against normal.
+	measure 'Hormuz % Last 28D' = CALCULATE ( [Transits vs Baseline % Last 28D], dim_chokepoint[chokepoint_id] = "chokepoint6" )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: 20e0d230-3dd7-5802-83ee-a6a655bc05cc
+
+	/// Suez, latest 28 days against normal.
+	measure 'Suez % Last 28D' = CALCULATE ( [Transits vs Baseline % Last 28D], dim_chokepoint[chokepoint_id] = "chokepoint1" )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: 018ff45a-adfa-5ea5-9d12-bcfa17ebd96f
+
+	/// Panama, latest 28 days against normal.
+	measure 'Panama % Last 28D' = CALCULATE ( [Transits vs Baseline % Last 28D], dim_chokepoint[chokepoint_id] = "chokepoint2" )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: dc55b765-e3c0-5e6f-8e27-83a67a50d1e7
+
+	/// Cape, latest 28 days against normal.
+	measure 'Cape % Last 28D' = CALCULATE ( [Transits vs Baseline % Last 28D], dim_chokepoint[chokepoint_id] = "chokepoint7" )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: 1b1dd883-d23b-5c8b-8ee6-9f5605090ae5
+
+	/// Suez: ships above or below normal, added up since 15 December 2023.
+	measure 'Suez Running vs Baseline' =
+			VAR s = DATE ( 2023, 12, 15 )
+			VAR d = MAX ( dim_date[date] )
+			RETURN
+			    IF (
+			        d >= s,
+			        CALCULATE ( [Ships vs Baseline], REMOVEFILTERS ( dim_date ), dim_date[date] >= s, dim_date[date] <= d, dim_chokepoint[chokepoint_id] = "chokepoint1" )
+			    )
+		formatString: +#,0;-#,0;0
+		displayFolder: Rerouting
+		lineageTag: aeb88c44-2956-5489-a64a-167a84faefd1
+
+	/// Cape: ships above or below normal, added up since 15 December 2023.
+	measure 'Cape Running vs Baseline' =
+			VAR s = DATE ( 2023, 12, 15 )
+			VAR d = MAX ( dim_date[date] )
+			RETURN
+			    IF (
+			        d >= s,
+			        CALCULATE ( [Ships vs Baseline], REMOVEFILTERS ( dim_date ), dim_date[date] >= s, dim_date[date] <= d, dim_chokepoint[chokepoint_id] = "chokepoint7" )
+			    )
+		formatString: +#,0;-#,0;0
+		displayFolder: Rerouting
+		lineageTag: a2622cc7-dfdb-5a7a-981d-e23176a16da8
+
+	/// Ships expected with no shock.
+	measure 'Forecast Ships' = SUM ( forecast_gap[forecast_ships] )
+		formatString: #,0
+		displayFolder: Events
+		lineageTag: 5b104432-8ca2-590c-8935-19ac5e053937
+
+	/// Ships that really passed.
+	measure 'Actual Ships' = SUM ( forecast_gap[actual_ships] )
+		formatString: #,0
+		displayFolder: Events
+		lineageTag: 58b2091b-980f-5974-9a54-b8af7ef395b1
+
+	/// Day after the shock when traffic first stayed 25% below normal for a week.
+	measure 'Days Until Left' = MIN ( vessel_type_timing[left_rel_day] )
+		formatString: 0
+		displayFolder: Events
+		lineageTag: f21d39f4-6d82-579c-bce4-6f3e9d24f8e0
+
+	/// Card colour for Hormuz.
+	measure 'Hormuz Colour' = CALCULATE ( [Status Colour], dim_chokepoint[chokepoint_id] = "chokepoint6" )
+		displayFolder: Traffic
+		lineageTag: 1880dcdc-709a-5d88-9c0f-59be4f0aa9b3
+
+	/// Card colour for Suez.
+	measure 'Suez Colour' = CALCULATE ( [Status Colour], dim_chokepoint[chokepoint_id] = "chokepoint1" )
+		displayFolder: Traffic
+		lineageTag: 2d7994fd-5da3-5d36-ae32-37faaa93ce7b
+
+	/// Card colour for Panama.
+	measure 'Panama Colour' = CALCULATE ( [Status Colour], dim_chokepoint[chokepoint_id] = "chokepoint2" )
+		displayFolder: Traffic
+		lineageTag: 7bafee41-1e74-53a7-bffb-6c50898d1385
+
+	/// Card colour for Cape.
+	measure 'Cape Colour' = CALCULATE ( [Status Colour], dim_chokepoint[chokepoint_id] = "chokepoint7" )
+		displayFolder: Traffic
+		lineageTag: 516e07cd-e9ae-58fb-a7a8-36567fca055a
+
+	/// Busy chokepoints at least 20% away from normal.
+	measure 'Big Change %' =
+			VAR p = [Busy Chokepoint %]
+			RETURN
+			    IF ( ABS ( p ) >= 0.2, p )
+		formatString: +0%;-0%;0%
+		displayFolder: Traffic
+		lineageTag: c0bba157-dc17-50f7-b5b0-f45082d0d6f3
+
+	column x
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 928ca6a8-cdee-5d7b-9fe1-d142a76a0086
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [x]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "x", 0 )
+

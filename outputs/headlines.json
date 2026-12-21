@@ -1,0 +1,169 @@
+{
+  "last_date": "2026-12-13",
+  "world_pct_last_28d": -11.3,
+  "hormuz_pct_last_28d": -95.93,
+  "suez_pct_last_28d": -29.46,
+  "panama_pct_last_28d": -18.19,
+  "bab_el_mandeb_pct_last_28d": -55.85,
+  "cape_pct_last_28d": 62.88,
+  "event_impact": {
+    "Bab el-Mandeb Strait": {
+      "event": "Red Sea",
+      "pct_transits_d30_90": -39.7,
+      "pct_tonnes_d30_90": -47.4,
+      "drop_start_date": "2023-12-30"
+    },
+    "Suez Canal": {
+      "event": "Red Sea",
+      "pct_transits_d30_90": -23.7,
+      "pct_tonnes_d30_90": -37.3,
+      "drop_start_date": "2024-01-24"
+    },
+    "Panama Canal": {
+      "event": "Panama",
+      "pct_transits_d30_90": -6.0,
+      "pct_tonnes_d30_90": -2.6,
+      "drop_start_date": "2023-11-03"
+    },
+    "Strait of Hormuz": {
+      "event": "Hormuz",
+      "pct_transits_d30_90": -93.5,
+      "pct_tonnes_d30_90": -95.8,
+      "drop_start_date": "2026-03-02"
+    }
+  },
+  "rerouting": {
+    "pre_window": "2023-06-15 to 2023-11-18",
+    "post_window": "2024-01-01 to 2024-12-31",
+    "controls": "Malacca Strait, Taiwan Strait, Korea Strait",
+    "suez_change_ships_per_day": -32.3,
+    "suez_ci_low": -34.6,
+    "suez_ci_high": -30.0,
+    "cape_change_ships_per_day": 36.9,
+    "cape_ci_low": 33.5,
+    "cape_ci_high": 40.3,
+    "rerouted_ships_per_day": 32.3,
+    "post_days": 366,
+    "rerouted_ships_total": 11810,
+    "detour_extra_days_assumed": 10.0,
+    "extra_ship_days": 118104,
+    "avg_tonnes_per_suez_ship": 45671,
+    "extra_tonne_days_bn": 5.4
+  },
+  "recovery": {
+    "Bab el-Mandeb Strait": {
+      "event_short_name": "Red Sea",
+      "recovery_days": NaN,
+      "status": "not recovered by 2026-12-13"
+    },
+    "Suez Canal": {
+      "event_short_name": "Red Sea",
+      "recovery_days": NaN,
+      "status": "not recovered by 2026-12-13"
+    },
+    "Panama Canal": {
+      "event_short_name": "Panama",
+      "recovery_days": 404.0,
+      "status": "recovered, but below again now"
+    },
+    "Strait of Hormuz": {
+      "event_short_name": "Hormuz",
+      "recovery_days": NaN,
+      "status": "not recovered by 2026-12-13"
+    }
+  },
+  "forecast_gap": {
+    "Bab el-Mandeb Strait": {
+      "event": "Red Sea",
+      "days": 365,
+      "gap_ships": 15771,
+      "gap_pct": -56.2,
+      "gap_tonnes_mn": 814.8
+    },
+    "Suez Canal": {
+      "event": "Red Sea",
+      "days": 365,
+      "gap_ships": 12741,
+      "gap_pct": -45.9,
+      "gap_tonnes_mn": 728.3
+    },
+    "Panama Canal": {
+      "event": "Panama",
+      "days": 365,
+      "gap_ships": 2179,
+      "gap_pct": -19.0,
+      "gap_tonnes_mn": 56.9
+    },
+    "Strait of Hormuz": {
+      "event": "Hormuz",
+      "days": 289,
+      "gap_ships": 23073,
+      "gap_pct": -93.2,
+      "gap_tonnes_mn": 877.1
+    }
+  },
+  "anomaly": {
+    "false_flags_per_chokepoint_year": 17.9,
+    "false_level_alerts_per_chokepoint_year": 2.15,
+    "events": {
+      "Bab el-Mandeb Strait": {
+        "event": "Red Sea",
+        "days_after_start": 30.0
+      },
+      "Suez Canal": {
+        "event": "Red Sea",
+        "days_after_start": NaN
+      },
+      "Panama Canal": {
+        "event": "Panama",
+        "days_after_start": NaN
+      },
+      "Strait of Hormuz": {
+        "event": "Hormuz",
+        "days_after_start": NaN
+      }
+    }
+  },
+  "country_impact": {
+    "Red Sea": {
+      "window": "2024-01-01 to 2024-12-01",
+      "same_pattern_as": [
+        "Panama"
+      ],
+      "top_loser_country": "Japan",
+      "top_loser_mt": -67.4,
+      "top_loser_pct": -7.71,
+      "top_gainer_country": "China",
+      "top_gainer_mt": 628.8
+    },
+    "Panama": {
+      "window": "2023-08-01 to 2024-07-01",
+      "same_pattern_as": [
+        "Red Sea"
+      ],
+      "top_loser_country": "Saudi Arabia",
+      "top_loser_mt": -63.8,
+      "top_loser_pct": -12.06,
+      "top_gainer_country": "China",
+      "top_gainer_mt": 601.1
+    },
+    "Hormuz": {
+      "window": "2026-03-01 to 2026-11-01",
+      "same_pattern_as": [],
+      "top_loser_country": "Saudi Arabia",
+      "top_loser_mt": -238.3,
+      "top_loser_pct": -56.87,
+      "top_gainer_country": "China",
+      "top_gainer_mt": 233.3
+    }
+  },
+  "clusters": {
+    "Near a hit chokepoint": 42,
+    "Little change": 186,
+    "Gained traffic": 42
+  },
+  "brent": {
+    "best_lag_days": 5,
+    "corr": -0.796
+  }
+}

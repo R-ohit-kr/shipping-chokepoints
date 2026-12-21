@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pbix.bak
+*.zip
+# Large or rebuildable data: run scripts/01_download.py and 03_build_database.py to make them
+data/raw/
+data/shipping.db
+
+# Power BI: personal settings (cache.abf stays, so the report opens with its data)
+**/.pbi/localSettings.json
+**/.pbi/editorSettings.json

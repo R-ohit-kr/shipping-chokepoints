@@ -1,0 +1,68 @@
+/// Day each ship type left and came back.
+table vessel_type_timing
+	lineageTag: 0db0bb85-cba8-53a2-b1d2-93822b05bf45
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: 18721592-a5ed-51a5-abd7-63f15deebb5b
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event
+		dataType: string
+		lineageTag: 99a4cc2b-0b37-5b71-904a-dde07531ec6b
+		summarizeBy: none
+		sourceColumn: event
+
+	column chokepoint
+		dataType: string
+		lineageTag: 461aebd1-cae7-5378-b2a6-f2a1e00042b7
+		summarizeBy: none
+		sourceColumn: chokepoint
+
+	column vessel_type
+		dataType: string
+		lineageTag: cd4085bf-81fe-56f6-9b15-5775cc837c20
+		summarizeBy: none
+		sourceColumn: vessel_type
+
+	column left_rel_day
+		dataType: double
+		formatString: 0
+		lineageTag: cb7d9969-0f98-5eea-8710-0c7b3dff8086
+		summarizeBy: none
+		sourceColumn: left_rel_day
+
+	column back_rel_day
+		dataType: double
+		formatString: 0
+		lineageTag: f01bdeee-488d-5b75-be0c-94df4b16bbf9
+		summarizeBy: none
+		sourceColumn: back_rel_day
+
+	column baseline_ships_per_day
+		dataType: double
+		formatString: 0
+		lineageTag: df60c04d-807d-591f-bbd4-4e69fe8f6070
+		summarizeBy: none
+		sourceColumn: baseline_ships_per_day
+
+	column 'Ship type'
+		dataType: string
+		lineageTag: 791baae6-ac7a-5241-9ea9-9de5e3d71934
+		summarizeBy: none
+		sourceColumn: Ship type
+
+	partition vessel_type_timing = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\vessel_type_timing.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event", "chokepoint", "vessel_type", "left_rel_day", "back_rel_day", "baseline_ships_per_day"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event", type text}, {"chokepoint", type text}, {"vessel_type", type text}, {"left_rel_day", type number}, {"back_rel_day", type number}, {"baseline_ships_per_day", type number}}, "en-US"),
+				    Named = Table.AddColumn(Typed, "Ship type", each Record.FieldOrDefault([container="Container", dry_bulk="Dry bulk", general_cargo="General cargo", roro="Car carriers", tanker="Tanker"], [vessel_type], [vessel_type]), type text)
+				in
+				    Named
+

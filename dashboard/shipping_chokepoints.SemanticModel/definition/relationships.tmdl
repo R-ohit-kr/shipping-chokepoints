@@ -1,0 +1,68 @@
+relationship fact_chokepoint_daily_date_key
+	fromColumn: fact_chokepoint_daily.date_key
+	toColumn: dim_date.date_key
+
+relationship fact_chokepoint_daily_chokepoint_id
+	fromColumn: fact_chokepoint_daily.chokepoint_id
+	toColumn: dim_chokepoint.chokepoint_id
+
+relationship fact_port_monthly_month_key
+	fromColumn: fact_port_monthly.month_key
+	toColumn: dim_month.month_key
+
+relationship fact_port_monthly_port_id
+	fromColumn: fact_port_monthly.port_id
+	toColumn: dim_port.port_id
+
+relationship dim_port_country_iso3
+	fromColumn: dim_port.country_iso3
+	toColumn: dim_country.country_iso3
+
+relationship bridge_event_chokepoint_event_id
+	fromColumn: bridge_event_chokepoint.event_id
+	toColumn: dim_event.event_id
+
+relationship bridge_event_chokepoint_chokepoint_id
+	fromColumn: bridge_event_chokepoint.chokepoint_id
+	toColumn: dim_chokepoint.chokepoint_id
+
+relationship port_clusters_port_id
+	fromColumn: port_clusters.port_id
+	toColumn: dim_port.port_id
+
+relationship ref_brent_daily_date_key
+	fromColumn: ref_brent_daily.date_key
+	toColumn: dim_date.date_key
+
+relationship recovery_days_event_id
+	fromColumn: recovery_days.event_id
+	toColumn: dim_event.event_id
+
+relationship vessel_type_timing_event_id
+	fromColumn: vessel_type_timing.event_id
+	toColumn: dim_event.event_id
+
+relationship forecast_daily_event_id
+	fromColumn: forecast_daily.event_id
+	toColumn: dim_event.event_id
+
+relationship forecast_gap_event_id
+	fromColumn: forecast_gap.event_id
+	toColumn: dim_event.event_id
+
+relationship anomaly_eval_event_id
+	fromColumn: anomaly_eval.event_id
+	toColumn: dim_event.event_id
+
+relationship country_impact_event_id
+	fromColumn: country_impact.event_id
+	toColumn: dim_event.event_id
+
+relationship port_impact_event_id
+	fromColumn: port_impact.event_id
+	toColumn: dim_event.event_id
+
+relationship event_impact_event_id
+	fromColumn: event_impact.event_id
+	toColumn: dim_event.event_id
+

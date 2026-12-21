@@ -1,0 +1,83 @@
+/// How fast each alert fired.
+table anomaly_eval
+	lineageTag: fc8fc91b-7fcd-529e-8bf2-462bacdbe6f6
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: d5bc12b8-93e7-59b4-80b8-97bc54e376e7
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event
+		dataType: string
+		lineageTag: 34606e90-7f47-581d-83a2-d94b618d273a
+		summarizeBy: none
+		sourceColumn: event
+
+	column chokepoint
+		dataType: string
+		lineageTag: 7a3bb38b-9c94-5eb8-adce-4638dd3978ef
+		summarizeBy: none
+		sourceColumn: chokepoint
+
+	column first_flag_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: c23116d2-4d86-5cba-a8a4-cd4967af90a6
+		summarizeBy: none
+		sourceColumn: first_flag_date
+
+	column days_after_start
+		dataType: double
+		formatString: 0
+		lineageTag: 8d137b7b-2b30-5dee-93fa-f376f67e3753
+		summarizeBy: none
+		sourceColumn: days_after_start
+
+	column flags_in_window
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c8b99a0-3f17-5b8f-93e8-718fa7fcf1a1
+		summarizeBy: sum
+		sourceColumn: flags_in_window
+
+	column false_flags_per_year_here
+		dataType: double
+		formatString: 0.0
+		lineageTag: cf5b9647-8e9b-58dc-80da-337b90dc9c24
+		summarizeBy: none
+		sourceColumn: false_flags_per_year_here
+
+	column level_alert_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 6cd43753-e4da-575f-82ae-f26befc2f1b9
+		summarizeBy: none
+		sourceColumn: level_alert_date
+
+	column level_alert_days_after_start
+		dataType: double
+		formatString: 0
+		lineageTag: 4832544e-6e4f-5f82-9ed8-544d3af64790
+		summarizeBy: none
+		sourceColumn: level_alert_days_after_start
+
+	column false_level_alerts_per_year_here
+		dataType: double
+		formatString: 0.0
+		lineageTag: c729e8ad-a711-528a-aa17-255b286d119d
+		summarizeBy: none
+		sourceColumn: false_level_alerts_per_year_here
+
+	partition anomaly_eval = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\anomaly_eval.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event", "chokepoint", "first_flag_date", "days_after_start", "flags_in_window", "false_flags_per_year_here", "level_alert_date", "level_alert_days_after_start", "false_level_alerts_per_year_here"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event", type text}, {"chokepoint", type text}, {"first_flag_date", type date}, {"days_after_start", type number}, {"flags_in_window", Int64.Type}, {"false_flags_per_year_here", type number}, {"level_alert_date", type date}, {"level_alert_days_after_start", type number}, {"false_level_alerts_per_year_here", type number}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,64 @@
+/// 28 chokepoints.
+table dim_chokepoint
+	lineageTag: 0ee3616c-cef3-5dac-80bb-ecf1bb24303a
+
+	column chokepoint_id
+		dataType: string
+		isHidden
+		lineageTag: 938bb1cf-043e-596b-88fe-aa78e6f55651
+		summarizeBy: none
+		sourceColumn: chokepoint_id
+
+	column chokepoint_name
+		dataType: string
+		lineageTag: 1c377318-9544-509d-b8ac-6b8b54714878
+		summarizeBy: none
+		sourceColumn: chokepoint_name
+
+	column region
+		dataType: string
+		lineageTag: 2462184f-0a08-5419-bbd1-782f492b45f9
+		summarizeBy: none
+		sourceColumn: region
+
+	column sea
+		dataType: string
+		lineageTag: 2c682b96-fe8d-54fb-8293-f42d73eecb53
+		summarizeBy: none
+		sourceColumn: sea
+
+	column latitude
+		dataType: double
+		lineageTag: 0e5b3050-938b-5c66-9f4f-f15217087f27
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: 0639dd49-d370-5dc3-bb35-09ab9dc1b1dc
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column alternative_route
+		dataType: string
+		lineageTag: ffccc44a-efed-5e27-900b-e887f8c1e2e9
+		summarizeBy: none
+		sourceColumn: alternative_route
+
+	column coords_source
+		dataType: string
+		lineageTag: 168b53cc-1936-595a-a791-2aec9eb9c03c
+		summarizeBy: none
+		sourceColumn: coords_source
+
+	partition dim_chokepoint = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\dim_chokepoint.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"chokepoint_id", "chokepoint_name", "region", "sea", "latitude", "longitude", "alternative_route", "coords_source"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"chokepoint_id", type text}, {"chokepoint_name", type text}, {"region", type text}, {"sea", type text}, {"latitude", type number}, {"longitude", type number}, {"alternative_route", type text}, {"coords_source", type text}}, "en-US")
+				in
+				    Typed
+

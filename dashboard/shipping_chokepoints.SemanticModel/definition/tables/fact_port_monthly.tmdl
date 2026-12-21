@@ -1,0 +1,69 @@
+/// Port calls, import and export tonnes per month, port and vessel type.
+table fact_port_monthly
+	lineageTag: 4490a07c-270e-5da5-ab3d-21f35086732c
+
+	column month_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3810490b-8311-5c95-a236-bf1ad0c92454
+		summarizeBy: none
+		sourceColumn: month_key
+
+	column port_id
+		dataType: string
+		isHidden
+		lineageTag: 44c6cba4-df32-5272-81c5-fe84755b3483
+		summarizeBy: none
+		sourceColumn: port_id
+
+	column vessel_type
+		dataType: string
+		lineageTag: c6ea5311-576a-5c6c-890a-4c3becb59816
+		summarizeBy: none
+		sourceColumn: vessel_type
+
+	column port_calls
+		dataType: int64
+		formatString: 0
+		lineageTag: 07be390d-aa6f-562d-a4ac-7797460093e9
+		summarizeBy: sum
+		sourceColumn: port_calls
+
+	column import_tonnes
+		dataType: double
+		lineageTag: 67d22abc-3c75-5724-aec1-e3b456373c0a
+		summarizeBy: sum
+		sourceColumn: import_tonnes
+
+	column export_tonnes
+		dataType: double
+		lineageTag: 4f3c509f-5a20-5581-ac94-0bf2cb00fb5b
+		summarizeBy: sum
+		sourceColumn: export_tonnes
+
+	column days_reported
+		dataType: int64
+		formatString: 0
+		lineageTag: 9124ec04-1a21-55da-906b-a4389a89440e
+		summarizeBy: none
+		sourceColumn: days_reported
+
+	column 'Ship type'
+		dataType: string
+		lineageTag: e091ee3b-e629-5b7f-9bd6-a78e1b222c0c
+		summarizeBy: none
+		sourceColumn: Ship type
+
+	partition fact_port_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\fact_port_monthly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"month_key", "port_id", "vessel_type", "port_calls", "import_tonnes", "export_tonnes", "days_reported"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"month_key", Int64.Type}, {"port_id", type text}, {"vessel_type", type text}, {"port_calls", Int64.Type}, {"import_tonnes", type number}, {"export_tonnes", type number}, {"days_reported", Int64.Type}}, "en-US"),
+				    Named = Table.AddColumn(Typed, "Ship type", each Record.FieldOrDefault([container="Container", dry_bulk="Dry bulk", general_cargo="General cargo", roro="Car carriers", tanker="Tanker"], [vessel_type], [vessel_type]), type text)
+				in
+				    Named
+

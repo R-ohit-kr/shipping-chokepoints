@@ -1,0 +1,19 @@
+table,check,rows_affected,detail
+chokepoints_daily,raw rows,81312,28 chokepoints
+chokepoints_daily,duplicate chokepoint-days dropped,0,kept the last copy
+chokepoints_daily,n_total != n_tanker + n_cargo,0,"left as is, types are used"
+chokepoints_daily,n_cargo != four cargo types,0,"left as is, types are used"
+chokepoints_daily,negative values,0,set to missing
+chokepoints_daily,missing chokepoint-days,0,"2019-01-01 to 2026-12-13; left missing, not filled with 0"
+chokepoints_daily,suspect zero days (data gaps),1,kept in the fact table with a flag; analysis treats them as missing
+fact_chokepoint_daily,rows written,406560,chokepoint x day x vessel type
+dim_chokepoint,chokepoints in data but not in reference,0,none
+ports_monthly,raw rows,26130,"390 ports, 67 month files"
+ports_monthly,duplicate port-months dropped,0,kept the last copy
+ports_monthly,negative values,0,set to missing
+ports_monthly,more days than the month has (duplicate days),0,should be 0
+fact_port_monthly,rows written,130650,port x month x vessel type
+fact_port_monthly,port-months with fewer than 25 days reported,390,kept; flagged by days_reported
+dim_port,ports in the project,390,selected in 01_download.py
+dim_country,countries,70,1 without a World Bank region
+ref_brent_daily,trading days,2018,holidays dropped

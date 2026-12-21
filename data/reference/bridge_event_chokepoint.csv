@@ -1,0 +1,12 @@
+event_id,chokepoint_id,role
+E1,chokepoint4,hit
+E2,chokepoint4,hit
+E2,chokepoint1,hit
+E2,chokepoint7,detour
+E3,chokepoint2,hit
+E4,chokepoint2,hit
+E5,chokepoint2,hit
+E6,chokepoint6,hit
+E7,chokepoint1,hit
+E8,chokepoint28,hit
+E8,chokepoint3,hit

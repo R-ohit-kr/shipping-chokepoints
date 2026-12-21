@@ -1,0 +1,4 @@
+/// Root folder of the project. Change this (Transform data > Edit parameters) if you move the project.
+expression ProjectFolder = "D:\DA\shipping_chokepoints\shipping-chokepoints-project\shipping-chokepoints" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: dabc8e9f-3df3-5d53-b416-062db07f1dfa
+

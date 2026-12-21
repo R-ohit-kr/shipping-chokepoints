@@ -1,0 +1,101 @@
+/// K-means port groups.
+table port_clusters
+	lineageTag: 5e6fcb0d-13d9-57b9-94ef-f48862a8e109
+
+	column port_id
+		dataType: string
+		isHidden
+		lineageTag: 55b4dc83-74e4-53e1-9a13-f1425c95b9d5
+		summarizeBy: none
+		sourceColumn: port_id
+
+	column tanker_share
+		dataType: double
+		lineageTag: 4b63f5b7-34df-5469-85c3-e0bbf0a5a294
+		summarizeBy: none
+		sourceColumn: tanker_share
+
+	column chg_red_sea
+		dataType: double
+		lineageTag: 487e9482-5571-5fc7-8dae-3af3dad4f832
+		summarizeBy: sum
+		sourceColumn: chg_red_sea
+
+	column chg_panama
+		dataType: double
+		lineageTag: 47a02208-5e34-51d9-952d-54f87bf7c091
+		summarizeBy: sum
+		sourceColumn: chg_panama
+
+	column chg_hormuz
+		dataType: double
+		lineageTag: 91670ca7-3043-535d-a7de-8511f1840a07
+		summarizeBy: sum
+		sourceColumn: chg_hormuz
+
+	column km_to_nearest_hit_chokepoint
+		dataType: double
+		lineageTag: 9a06a580-bb01-5b84-bada-87f103a8114d
+		summarizeBy: none
+		sourceColumn: km_to_nearest_hit_chokepoint
+
+	column log_km
+		dataType: double
+		lineageTag: e0ad42c2-833f-5f80-98fd-883c33ef8281
+		summarizeBy: none
+		sourceColumn: log_km
+
+	column cluster
+		dataType: int64
+		formatString: 0
+		lineageTag: b91f1006-e016-5d3f-99a9-0d36b138562e
+		summarizeBy: none
+		sourceColumn: cluster
+
+	column cluster_name
+		dataType: string
+		lineageTag: 23edfe8d-7355-5436-8036-c56c2ec192ec
+		summarizeBy: none
+		sourceColumn: cluster_name
+
+	column port_name
+		dataType: string
+		lineageTag: 5afd4c18-106b-51a3-9259-10d23bbea054
+		summarizeBy: none
+		sourceColumn: port_name
+
+	column country
+		dataType: string
+		lineageTag: a627c362-b9ae-5dff-9e06-6e35f15ad38c
+		summarizeBy: none
+		sourceColumn: country
+
+	column country_iso3
+		dataType: string
+		lineageTag: d2a9ab95-6243-5c9f-a883-df7ad2a4360a
+		summarizeBy: none
+		sourceColumn: country_iso3
+
+	column latitude
+		dataType: double
+		lineageTag: d099ac92-7445-5bf1-8ee7-c9344369aa67
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: d14dcbb2-424e-5e06-abcd-675b6495f4bd
+		summarizeBy: none
+		sourceColumn: longitude
+
+	partition port_clusters = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\port_clusters.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"port_id", "tanker_share", "chg_red_sea", "chg_panama", "chg_hormuz", "km_to_nearest_hit_chokepoint", "log_km", "cluster", "cluster_name", "port_name", "country", "country_iso3", "latitude", "longitude"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"port_id", type text}, {"tanker_share", type number}, {"chg_red_sea", type number}, {"chg_panama", type number}, {"chg_hormuz", type number}, {"km_to_nearest_hit_chokepoint", type number}, {"log_km", type number}, {"cluster", Int64.Type}, {"cluster_name", type text}, {"port_name", type text}, {"country", type text}, {"country_iso3", type text}, {"latitude", type number}, {"longitude", type number}}, "en-US")
+				in
+				    Typed
+

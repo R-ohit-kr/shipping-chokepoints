@@ -1,0 +1,21 @@
+event_id,event,chokepoint,vessel_type,left_rel_day,back_rel_day,baseline_ships_per_day
+E2,Red Sea,Bab el-Mandeb Strait,container,4.0,,17.3
+E2,Red Sea,Bab el-Mandeb Strait,dry_bulk,87.0,,14.9
+E2,Red Sea,Bab el-Mandeb Strait,general_cargo,40.0,264.0,4.7
+E2,Red Sea,Bab el-Mandeb Strait,roro,12.0,,3.4
+E2,Red Sea,Bab el-Mandeb Strait,tanker,31.0,,19.9
+E2,Red Sea,Suez Canal,container,9.0,,18.1
+E2,Red Sea,Suez Canal,dry_bulk,211.0,,14.6
+E2,Red Sea,Suez Canal,general_cargo,124.0,,5.6
+E2,Red Sea,Suez Canal,roro,17.0,,2.8
+E2,Red Sea,Suez Canal,tanker,195.0,775.0,18.6
+E3,Panama,Panama Canal,container,,,7.4
+E3,Panama,Panama Canal,dry_bulk,-1.0,,7.4
+E3,Panama,Panama Canal,general_cargo,9.0,809.0,2.8
+E3,Panama,Panama Canal,roro,8.0,945.0,2.2
+E3,Panama,Panama Canal,tanker,101.0,341.0,12.9
+E6,Hormuz,Strait of Hormuz,container,4.0,,12.4
+E6,Hormuz,Strait of Hormuz,dry_bulk,3.0,,13.9
+E6,Hormuz,Strait of Hormuz,general_cargo,6.0,,3.3
+E6,Hormuz,Strait of Hormuz,roro,3.0,,1.9
+E6,Hormuz,Strait of Hormuz,tanker,2.0,,49.9

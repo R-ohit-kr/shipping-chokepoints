@@ -1,0 +1,29 @@
+chokepoint_id,chokepoint_name,region,sea,approx_lat,approx_lon,alternative_route
+chokepoint1,Suez Canal,Middle East and North Africa,Red Sea to Mediterranean,30.60,32.34,Cape of Good Hope
+chokepoint2,Panama Canal,Central America,Caribbean to Pacific,9.08,-79.68,Magellan Strait or US rail land bridge
+chokepoint3,Bosporus Strait,Europe,Black Sea to Mediterranean,41.12,29.07,None
+chokepoint4,Bab el-Mandeb Strait,Middle East and North Africa,Red Sea to Gulf of Aden,12.58,43.33,Cape of Good Hope
+chokepoint5,Malacca Strait,Southeast Asia,Indian Ocean to South China Sea,2.50,101.50,Sunda or Lombok Strait
+chokepoint6,Strait of Hormuz,Middle East and North Africa,Persian Gulf to Gulf of Oman,26.57,56.25,None (pipelines only)
+chokepoint7,Cape of Good Hope,Sub-Saharan Africa,Atlantic to Indian Ocean,-34.36,18.47,Suez Canal
+chokepoint8,Gibraltar Strait,Europe,Atlantic to Mediterranean,35.97,-5.50,None
+chokepoint9,Dover Strait,Europe,English Channel to North Sea,51.00,1.45,None
+chokepoint10,Oresund Strait,Europe,North Sea to Baltic,55.90,12.70,Great Belt
+chokepoint11,Taiwan Strait,East Asia,East China Sea to South China Sea,24.50,119.50,East of Taiwan
+chokepoint12,Korea Strait,East Asia,Sea of Japan to East China Sea,34.50,129.00,None
+chokepoint13,Tsugaru Strait,East Asia,Sea of Japan to Pacific,41.50,140.50,None
+chokepoint14,Luzon Strait,East Asia,South China Sea to Pacific,20.50,121.00,None
+chokepoint15,Lombok Strait,Southeast Asia,Indian Ocean to Java Sea,-8.70,115.70,Malacca Strait
+chokepoint16,Ombai Strait,Southeast Asia,Banda Sea to Savu Sea,-8.40,125.00,None
+chokepoint17,Bohai Strait,East Asia,Bohai Sea to Yellow Sea,38.30,121.00,None
+chokepoint18,Torres Strait,Oceania,Coral Sea to Arafura Sea,-10.50,142.20,None
+chokepoint19,Sunda Strait,Southeast Asia,Indian Ocean to Java Sea,-6.00,105.80,Malacca Strait
+chokepoint20,Makassar Strait,Southeast Asia,Celebes Sea to Java Sea,-2.00,118.00,None
+chokepoint21,Magellan Strait,South America,Atlantic to Pacific,-53.50,-70.50,Panama Canal
+chokepoint22,Yucatan Channel,Central America,Gulf of Mexico to Caribbean,21.80,-85.50,None
+chokepoint23,Windward Passage,Caribbean,Atlantic to Caribbean,20.00,-73.80,None
+chokepoint24,Mona Passage,Caribbean,Atlantic to Caribbean,18.30,-67.90,None
+chokepoint25,Balabac Strait,Southeast Asia,South China Sea to Sulu Sea,7.60,117.00,None
+chokepoint26,Bering Strait,Arctic,Pacific to Arctic,65.80,-169.00,None
+chokepoint27,Mindoro Strait,Southeast Asia,South China Sea to Sulu Sea,12.50,120.50,None
+chokepoint28,Kerch Strait,Europe,Black Sea to Sea of Azov,45.30,36.50,None

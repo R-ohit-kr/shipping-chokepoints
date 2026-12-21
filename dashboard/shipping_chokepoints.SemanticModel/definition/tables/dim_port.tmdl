@@ -1,0 +1,83 @@
+/// 390 ports.
+table dim_port
+	lineageTag: a51382d9-9cfe-522a-99ba-06d8d95d743f
+
+	column port_id
+		dataType: string
+		isHidden
+		lineageTag: 4e95b050-949c-540a-ba11-5043e74e892f
+		summarizeBy: none
+		sourceColumn: port_id
+
+	column port_name
+		dataType: string
+		lineageTag: 82110b02-fe33-5e7a-b036-5d0cba065f5c
+		summarizeBy: none
+		sourceColumn: port_name
+
+	column country
+		dataType: string
+		lineageTag: 64d9f164-566a-596d-af71-887ebfd6efb7
+		summarizeBy: none
+		sourceColumn: country
+
+	column country_iso3
+		dataType: string
+		lineageTag: 74f45d87-f90c-53b3-bdf2-eda6348dcd96
+		summarizeBy: none
+		sourceColumn: country_iso3
+
+	column continent
+		dataType: string
+		lineageTag: 41a70146-966f-5b1a-a53d-12154007edca
+		summarizeBy: none
+		sourceColumn: continent
+
+	column latitude
+		dataType: double
+		lineageTag: f4c5217c-7bf1-5244-9dc1-c7143d1be1c2
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: 3ed52371-d455-5be8-949d-6bd568af2c6a
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column vessel_count_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e67b755-5a72-5261-b003-8e98d451d18a
+		summarizeBy: sum
+		sourceColumn: vessel_count_total
+
+	column vessel_count_tanker
+		dataType: double
+		lineageTag: c1b0dcd6-73b6-57cb-8681-f5c58e28bc0a
+		summarizeBy: sum
+		sourceColumn: vessel_count_tanker
+
+	column industry_top1
+		dataType: string
+		lineageTag: 1271a94d-b808-5b98-b34f-8d7cdeae3f00
+		summarizeBy: none
+		sourceColumn: industry_top1
+
+	column size_band
+		dataType: string
+		lineageTag: 7d6764dd-c0e6-58dc-8d3b-57be50a4d013
+		summarizeBy: none
+		sourceColumn: size_band
+
+	partition dim_port = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\dim_port.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"port_id", "port_name", "country", "country_iso3", "continent", "latitude", "longitude", "vessel_count_total", "vessel_count_tanker", "industry_top1", "size_band"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"port_id", type text}, {"port_name", type text}, {"country", type text}, {"country_iso3", type text}, {"continent", type text}, {"latitude", type number}, {"longitude", type number}, {"vessel_count_total", Int64.Type}, {"vessel_count_tanker", type number}, {"industry_top1", type text}, {"size_band", type text}}, "en-US")
+				in
+				    Typed
+

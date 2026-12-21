@@ -1,0 +1,5 @@
+event_id,event,chokepoint,start_date,drop_start_rel_day,drop_start_date,baseline_ships_per_day,actual_ships_per_day_d30_90,pct_transits_d30_90,pct_tonnes_d30_90,worst_pct_28d,worst_pct_7d
+E2,Red Sea,Bab el-Mandeb Strait,2023-12-15,15,2023-12-30,56.9,34.3,-39.7,-47.4,-53.4,-51.2
+E2,Red Sea,Suez Canal,2023-12-15,40,2024-01-24,55.8,42.6,-23.7,-37.3,-45.0,-37.4
+E3,Panama,Panama Canal,2023-07-30,96,2023-11-03,32.6,30.7,-6.0,-2.6,-40.5,-46.5
+E6,Hormuz,Strait of Hormuz,2026-02-28,2,2026-03-02,84.7,5.5,-93.5,-95.8,-96.9,-98.5

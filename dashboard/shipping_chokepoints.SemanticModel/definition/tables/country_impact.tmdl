@@ -1,0 +1,99 @@
+/// Change in port tonnes by country and event.
+table country_impact
+	lineageTag: c45f16df-d631-5daf-95ca-6a6a1458d375
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: fdf27729-200a-58c0-92f1-74168564b110
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event_short_name
+		dataType: string
+		lineageTag: 40ed8f8a-50df-58c2-a447-03a1c9d13615
+		summarizeBy: none
+		sourceColumn: event_short_name
+
+	column country_iso3
+		dataType: string
+		lineageTag: 1f8100ff-2b61-5d3b-b857-a1684a621223
+		summarizeBy: none
+		sourceColumn: country_iso3
+
+	column country_name
+		dataType: string
+		lineageTag: 64a7d8d7-6fdd-5607-ab7f-ddbdc69086e1
+		summarizeBy: none
+		sourceColumn: country_name
+
+	column region
+		dataType: string
+		lineageTag: e7da2db8-5788-5843-a2a2-faa3523a1fbf
+		summarizeBy: none
+		sourceColumn: region
+
+	column n_ports
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ef727f2-5cd3-5da5-b8ba-d2267ae7336d
+		summarizeBy: sum
+		sourceColumn: n_ports
+
+	column event_tonnes
+		dataType: double
+		lineageTag: f3463c43-d61b-5e6a-a3f6-ec2063ba0232
+		summarizeBy: sum
+		sourceColumn: event_tonnes
+
+	column baseline_tonnes
+		dataType: double
+		lineageTag: ac618625-13c0-5204-9562-10e1ca72dfa4
+		summarizeBy: sum
+		sourceColumn: baseline_tonnes
+
+	column change_tonnes
+		dataType: double
+		lineageTag: 12658a6c-cbd4-5c5c-ad3c-4045eb1aad12
+		summarizeBy: sum
+		sourceColumn: change_tonnes
+
+	column pct_change
+		dataType: double
+		formatString: 0.0
+		lineageTag: b506dbe9-fcbc-5a19-87d8-56fa868ae2e8
+		summarizeBy: none
+		sourceColumn: pct_change
+
+	column loss_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fce81be-f495-5e72-9d23-5b481e205b0a
+		summarizeBy: none
+		sourceColumn: loss_rank
+
+	column typical_port_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: f1449705-edc5-5c2f-8900-df01fcec0b75
+		summarizeBy: none
+		sourceColumn: typical_port_pct
+
+	column pct_vs_typical_port
+		dataType: double
+		formatString: 0.0
+		lineageTag: 9548eb27-c2ad-585a-be9b-8dc64aa09566
+		summarizeBy: none
+		sourceColumn: pct_vs_typical_port
+
+	partition country_impact = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\country_impact.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event_short_name", "country_iso3", "country_name", "region", "n_ports", "event_tonnes", "baseline_tonnes", "change_tonnes", "pct_change", "loss_rank", "typical_port_pct", "pct_vs_typical_port"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event_short_name", type text}, {"country_iso3", type text}, {"country_name", type text}, {"region", type text}, {"n_ports", Int64.Type}, {"event_tonnes", type number}, {"baseline_tonnes", type number}, {"change_tonnes", type number}, {"pct_change", type number}, {"loss_rank", Int64.Type}, {"typical_port_pct", type number}, {"pct_vs_typical_port", type number}}, "en-US")
+				in
+				    Typed
+

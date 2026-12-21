@@ -1,0 +1,138 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "p5al",
+  "position": {
+    "x": 772,
+    "y": 82,
+    "z": 11000,
+    "height": 224,
+    "width": 492,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anomaly_eval"
+                    }
+                  },
+                  "Property": "chokepoint"
+                }
+              },
+              "queryRef": "anomaly_eval.chokepoint",
+              "displayName": "Chokepoint"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anomaly_eval"
+                    }
+                  },
+                  "Property": "level_alert_days_after_start"
+                }
+              },
+              "queryRef": "anomaly_eval.level_alert_days_after_start",
+              "displayName": "Level rule"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anomaly_eval"
+                    }
+                  },
+                  "Property": "days_after_start"
+                }
+              },
+              "queryRef": "anomaly_eval.days_after_start",
+              "displayName": "STL flag"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anomaly_eval"
+                    }
+                  },
+                  "Property": "false_level_alerts_per_year_here"
+                }
+              },
+              "queryRef": "anomaly_eval.false_level_alerts_per_year_here",
+              "displayName": "False (level)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "anomaly_eval"
+                    }
+                  },
+                  "Property": "false_flags_per_year_here"
+                }
+              },
+              "queryRef": "anomaly_eval.false_flags_per_year_here",
+              "displayName": "False (STL)"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Day each alarm fired (blank = missed), false alarms a year'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

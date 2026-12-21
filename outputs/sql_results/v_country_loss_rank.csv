@@ -1,0 +1,211 @@
+event_id,event_short_name,country_iso3,country_name,region,n_ports,event_tonnes,baseline_tonnes,change_tonnes,pct_change,loss_rank
+E2,Red Sea,JPN,Japan,East Asia & Pacific,50,807156113.0,874567650.0,-67411537.0,-7.71,1
+E2,Red Sea,HKG,"Hong Kong SAR, China",East Asia & Pacific,1,193189996.0,243574120.0,-50384124.0,-20.69,2
+E2,Red Sea,NLD,Netherlands,Europe & Central Asia,6,485308609.0,529233581.0,-43924972.0,-8.3,3
+E2,Red Sea,SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",16,492105932.0,528624564.0,-36518632.0,-6.91,4
+E2,Red Sea,DEU,Germany,Europe & Central Asia,4,201919099.0,221058860.0,-19139761.0,-8.66,5
+E2,Red Sea,TWN,Taiwan Province of China,,4,278115833.0,295229788.0,-17113955.0,-5.8,6
+E2,Red Sea,QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",4,97264506.0,107340271.0,-10075765.0,-9.39,7
+E2,Red Sea,ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",5,27244412.0,36949908.0,-9705496.0,-26.27,8
+E2,Red Sea,ARG,Argentina,Latin America & Caribbean ,2,67549197.0,75423457.0,-7874260.0,-10.44,9
+E2,Red Sea,GRC,Greece,Europe & Central Asia,4,75333412.0,82367604.0,-7034192.0,-8.54,10
+E2,Red Sea,GBR,United Kingdom,Europe & Central Asia,11,174082330.0,181075478.0,-6993148.0,-3.86,11
+E2,Red Sea,LTU,Lithuania,Europe & Central Asia,1,22234077.0,28831398.0,-6597321.0,-22.88,12
+E2,Red Sea,LVA,Latvia,Europe & Central Asia,1,10427785.0,17021057.0,-6593272.0,-38.74,13
+E2,Red Sea,BEL,Belgium,Europe & Central Asia,3,300250017.0,304835246.0,-4585229.0,-1.5,14
+E2,Red Sea,KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",4,53897306.0,58061859.0,-4164553.0,-7.17,15
+E2,Red Sea,JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",1,13237320.0,17100529.0,-3863209.0,-22.59,16
+E2,Red Sea,SDN,Sudan,Sub-Saharan Africa ,3,9237275.0,12918889.0,-3681614.0,-28.5,17
+E2,Red Sea,ZAF,South Africa,Sub-Saharan Africa ,2,129766410.0,132876192.0,-3109782.0,-2.34,18
+E2,Red Sea,PHL,Philippines,East Asia & Pacific,4,53339269.0,55923740.0,-2584471.0,-4.62,19
+E2,Red Sea,YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",6,11696878.0,14088834.0,-2391956.0,-16.98,20
+E2,Red Sea,MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",1,15563615.0,17414230.0,-1850615.0,-10.63,21
+E2,Red Sea,FIN,Finland,Europe & Central Asia,1,5283218.0,6522294.0,-1239076.0,-19.0,22
+E2,Red Sea,BGR,Bulgaria,Europe & Central Asia,1,14069793.0,15270044.0,-1200251.0,-7.86,23
+E2,Red Sea,FRA,France,Europe & Central Asia,3,104883203.0,106075606.0,-1192403.0,-1.12,24
+E2,Red Sea,NGA,Nigeria,Sub-Saharan Africa ,1,22071922.0,22997683.0,-925761.0,-4.03,25
+E2,Red Sea,JAM,Jamaica,Latin America & Caribbean ,1,7479822.0,8221609.0,-741787.0,-9.02,26
+E2,Red Sea,DNK,Denmark,Europe & Central Asia,1,3715510.0,4180068.0,-464558.0,-11.11,27
+E2,Red Sea,OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",6,122679687.0,123073610.0,-393923.0,-0.32,28
+E2,Red Sea,SWE,Sweden,Europe & Central Asia,1,22458758.0,22604578.0,-145820.0,-0.65,29
+E2,Red Sea,BGD,Bangladesh,South Asia,1,19113943.0,19137316.0,-23373.0,-0.12,30
+E2,Red Sea,ERI,Eritrea,Sub-Saharan Africa ,1,618034.0,617985.0,49.0,0.01,31
+E2,Red Sea,IRL,Ireland,Europe & Central Asia,1,11973910.0,11436325.0,537585.0,4.7,32
+E2,Red Sea,RUS,Russian Federation,Europe & Central Asia,7,260004706.0,259427265.0,577441.0,0.22,33
+E2,Red Sea,LKA,Sri Lanka,South Asia,1,29500088.0,28865921.0,634167.0,2.2,34
+E2,Red Sea,AZE,Azerbaijan,Europe & Central Asia,1,5366717.0,4543312.0,823405.0,18.12,35
+E2,Red Sea,SEN,Senegal,Sub-Saharan Africa ,1,15709683.0,14561200.0,1148483.0,7.89,36
+E2,Red Sea,ECU,Ecuador,Latin America & Caribbean ,1,11638673.0,10404850.0,1233823.0,11.86,37
+E2,Red Sea,KEN,Kenya,Sub-Saharan Africa ,1,26068635.0,24639178.0,1429457.0,5.8,38
+E2,Red Sea,DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",1,18092180.0,15039662.0,3052518.0,20.3,39
+E2,Red Sea,PRT,Portugal,Europe & Central Asia,3,54039642.0,50514910.0,3524732.0,6.98,40
+E2,Red Sea,ROU,Romania,Europe & Central Asia,1,40973020.0,37023210.0,3949810.0,10.67,41
+E2,Red Sea,MMR,Myanmar,East Asia & Pacific,1,12857662.0,8172900.0,4684762.0,57.32,42
+E2,Red Sea,COL,Colombia,Latin America & Caribbean ,1,28148393.0,23440814.0,4707579.0,20.08,43
+E2,Red Sea,BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",2,38855007.0,33560302.0,5294705.0,15.78,44
+E2,Red Sea,CIV,Cote d'Ivoire,Sub-Saharan Africa ,1,21248429.0,14888020.0,6360409.0,42.72,45
+E2,Red Sea,PER,Peru,Latin America & Caribbean ,1,49852379.0,43074752.0,6777627.0,15.73,46
+E2,Red Sea,IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",13,61313950.0,54310222.0,7003728.0,12.9,47
+E2,Red Sea,IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",2,166533935.0,155589859.0,10944076.0,7.03,48
+E2,Red Sea,MEX,Mexico,Latin America & Caribbean ,4,144422685.0,130850275.0,13572410.0,10.37,49
+E2,Red Sea,ITA,Italy,Europe & Central Asia,7,178493989.0,164908253.0,13585736.0,8.24,50
+E2,Red Sea,CAN,Canada,North America,1,99401952.0,85152259.0,14249693.0,16.73,51
+E2,Red Sea,POL,Poland,Europe & Central Asia,3,101976890.0,85029080.0,16947810.0,19.93,52
+E2,Red Sea,TUR,Turkiye,Europe & Central Asia,12,295668480.0,273189048.0,22479432.0,8.23,53
+E2,Red Sea,NOR,Norway,Europe & Central Asia,3,63709902.0,41167453.0,22542449.0,54.76,54
+E2,Red Sea,THA,Thailand,East Asia & Pacific,5,185033259.0,161785906.0,23247353.0,14.37,55
+E2,Red Sea,ESP,Spain,Europe & Central Asia,9,328582964.0,302365658.0,26217306.0,8.67,56
+E2,Red Sea,PAN,Panama,Latin America & Caribbean ,9,175030152.0,148582745.0,26447407.0,17.8,57
+E2,Red Sea,EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",11,188967958.0,157483566.0,31484392.0,19.99,58
+E2,Red Sea,SGP,Singapore,East Asia & Pacific,3,848305967.0,816550896.0,31755071.0,3.89,59
+E2,Red Sea,VNM,Viet Nam,East Asia & Pacific,7,171817420.0,135038009.0,36779411.0,27.24,60
+E2,Red Sea,AUS,Australia,East Asia & Pacific,6,883619549.0,842913265.0,40706284.0,4.83,61
+E2,Red Sea,IDN,Indonesia,East Asia & Pacific,13,426298196.0,378820454.0,47477742.0,12.53,62
+E2,Red Sea,MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",2,147712063.0,96514760.0,51197303.0,53.05,63
+E2,Red Sea,BRA,Brazil,Latin America & Caribbean ,5,467947066.0,415933908.0,52013158.0,12.51,64
+E2,Red Sea,USA,United States,North America,10,942381484.0,887568829.0,54812655.0,6.18,65
+E2,Red Sea,IND,India,South Asia,6,377206671.0,322362578.0,54844093.0,17.01,66
+E2,Red Sea,MYS,Malaysia,East Asia & Pacific,6,270240455.0,208772098.0,61468357.0,29.44,67
+E2,Red Sea,ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",15,507922835.0,444067677.0,63855158.0,14.38,68
+E2,Red Sea,KOR,"Korea, Rep.",East Asia & Pacific,7,723020123.0,615027054.0,107993069.0,17.56,69
+E2,Red Sea,CHN,China,East Asia & Pacific,45,6203764523.0,5574968787.0,628795736.0,11.28,70
+E3,Panama,SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",16,464866654.0,528624564.0,-63757910.0,-12.06,1
+E3,Panama,JPN,Japan,East Asia & Pacific,50,814044511.0,874567650.0,-60523139.0,-6.92,2
+E3,Panama,HKG,"Hong Kong SAR, China",East Asia & Pacific,1,196512210.0,243574120.0,-47061910.0,-19.32,3
+E3,Panama,NLD,Netherlands,Europe & Central Asia,6,484689621.0,529233581.0,-44543960.0,-8.42,4
+E3,Panama,DEU,Germany,Europe & Central Asia,4,201164910.0,221058860.0,-19893950.0,-9.0,5
+E3,Panama,TWN,Taiwan Province of China,,4,276660385.0,295229788.0,-18569403.0,-6.29,6
+E3,Panama,BEL,Belgium,Europe & Central Asia,3,292574872.0,304835246.0,-12260374.0,-4.02,7
+E3,Panama,GBR,United Kingdom,Europe & Central Asia,11,169658459.0,181075478.0,-11417019.0,-6.31,8
+E3,Panama,ARG,Argentina,Latin America & Caribbean ,2,64525061.0,75423457.0,-10898396.0,-14.45,9
+E3,Panama,LTU,Lithuania,Europe & Central Asia,1,20385138.0,28831398.0,-8446260.0,-29.3,10
+E3,Panama,ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",5,29438516.0,36949908.0,-7511392.0,-20.33,11
+E3,Panama,QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",4,100318593.0,107340271.0,-7021678.0,-6.54,12
+E3,Panama,LVA,Latvia,Europe & Central Asia,1,10347956.0,17021057.0,-6673101.0,-39.2,13
+E3,Panama,GRC,Greece,Europe & Central Asia,4,76499224.0,82367604.0,-5868380.0,-7.12,14
+E3,Panama,ZAF,South Africa,Sub-Saharan Africa ,2,127998161.0,132876192.0,-4878031.0,-3.67,15
+E3,Panama,FRA,France,Europe & Central Asia,3,102421982.0,106075606.0,-3653624.0,-3.44,16
+E3,Panama,JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",1,14303025.0,17100529.0,-2797504.0,-16.36,17
+E3,Panama,PHL,Philippines,East Asia & Pacific,4,53270214.0,55923740.0,-2653526.0,-4.74,18
+E3,Panama,IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",13,52142344.0,54310222.0,-2167878.0,-3.99,19
+E3,Panama,YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",6,11950729.0,14088834.0,-2138105.0,-15.18,20
+E3,Panama,SDN,Sudan,Sub-Saharan Africa ,3,10851915.0,12918889.0,-2066974.0,-16.0,21
+E3,Panama,NGA,Nigeria,Sub-Saharan Africa ,1,21253421.0,22997683.0,-1744262.0,-7.58,22
+E3,Panama,LKA,Sri Lanka,South Asia,1,27372800.0,28865921.0,-1493121.0,-5.17,23
+E3,Panama,MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",1,16066835.0,17414230.0,-1347395.0,-7.74,24
+E3,Panama,KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",4,56726635.0,58061859.0,-1335224.0,-2.3,25
+E3,Panama,SWE,Sweden,Europe & Central Asia,1,21397461.0,22604578.0,-1207117.0,-5.34,26
+E3,Panama,FIN,Finland,Europe & Central Asia,1,5466539.0,6522294.0,-1055755.0,-16.19,27
+E3,Panama,JAM,Jamaica,Latin America & Caribbean ,1,7568015.0,8221609.0,-653594.0,-7.95,28
+E3,Panama,KEN,Kenya,Sub-Saharan Africa ,1,24121174.0,24639178.0,-518004.0,-2.1,29
+E3,Panama,DNK,Denmark,Europe & Central Asia,1,3792651.0,4180068.0,-387417.0,-9.27,30
+E3,Panama,BGR,Bulgaria,Europe & Central Asia,1,15111535.0,15270044.0,-158509.0,-1.04,31
+E3,Panama,ERI,Eritrea,Sub-Saharan Africa ,1,489594.0,617985.0,-128391.0,-20.78,32
+E3,Panama,IRL,Ireland,Europe & Central Asia,1,11521778.0,11436325.0,85453.0,0.75,33
+E3,Panama,BGD,Bangladesh,South Asia,1,19343259.0,19137316.0,205943.0,1.08,34
+E3,Panama,SEN,Senegal,Sub-Saharan Africa ,1,15322605.0,14561200.0,761405.0,5.23,35
+E3,Panama,ECU,Ecuador,Latin America & Caribbean ,1,11603107.0,10404850.0,1198257.0,11.52,36
+E3,Panama,AZE,Azerbaijan,Europe & Central Asia,1,6342899.0,4543312.0,1799587.0,39.61,37
+E3,Panama,PRT,Portugal,Europe & Central Asia,3,52721981.0,50514910.0,2207071.0,4.37,38
+E3,Panama,MMR,Myanmar,East Asia & Pacific,1,10784519.0,8172900.0,2611619.0,31.95,39
+E3,Panama,DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",1,17866693.0,15039662.0,2827031.0,18.8,40
+E3,Panama,OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",6,126173309.0,123073610.0,3099699.0,2.52,41
+E3,Panama,PER,Peru,Latin America & Caribbean ,1,47358685.0,43074752.0,4283933.0,9.95,42
+E3,Panama,COL,Colombia,Latin America & Caribbean ,1,28158000.0,23440814.0,4717186.0,20.12,43
+E3,Panama,CIV,Cote d'Ivoire,Sub-Saharan Africa ,1,19951392.0,14888020.0,5063372.0,34.01,44
+E3,Panama,BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",2,39685629.0,33560302.0,6125327.0,18.25,45
+E3,Panama,CAN,Canada,North America,1,91523384.0,85152259.0,6371125.0,7.48,46
+E3,Panama,ITA,Italy,Europe & Central Asia,7,173108332.0,164908253.0,8200079.0,4.97,47
+E3,Panama,RUS,Russian Federation,Europe & Central Asia,7,270864217.0,259427265.0,11436952.0,4.41,48
+E3,Panama,MEX,Mexico,Latin America & Caribbean ,4,144588610.0,130850275.0,13738335.0,10.5,49
+E3,Panama,ROU,Romania,Europe & Central Asia,1,51230340.0,37023210.0,14207130.0,38.37,50
+E3,Panama,IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",2,173270450.0,155589859.0,17680591.0,11.36,51
+E3,Panama,POL,Poland,Europe & Central Asia,3,104024134.0,85029080.0,18995054.0,22.34,52
+E3,Panama,SGP,Singapore,East Asia & Pacific,3,836170412.0,816550896.0,19619516.0,2.4,53
+E3,Panama,THA,Thailand,East Asia & Pacific,5,182060725.0,161785906.0,20274819.0,12.53,54
+E3,Panama,EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",11,178635419.0,157483566.0,21151853.0,13.43,55
+E3,Panama,ESP,Spain,Europe & Central Asia,9,325129002.0,302365658.0,22763344.0,7.53,56
+E3,Panama,NOR,Norway,Europe & Central Asia,3,64894652.0,41167453.0,23727199.0,57.64,57
+E3,Panama,PAN,Panama,Latin America & Caribbean ,9,172660166.0,148582745.0,24077421.0,16.2,58
+E3,Panama,TUR,Turkiye,Europe & Central Asia,12,300230505.0,273189048.0,27041457.0,9.9,59
+E3,Panama,USA,United States,North America,10,915314322.0,887568829.0,27745493.0,3.13,60
+E3,Panama,VNM,Viet Nam,East Asia & Pacific,7,167574723.0,135038009.0,32536714.0,24.09,61
+E3,Panama,AUS,Australia,East Asia & Pacific,6,877259215.0,842913265.0,34345950.0,4.07,62
+E3,Panama,MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",2,139923290.0,96514760.0,43408530.0,44.98,63
+E3,Panama,IND,India,South Asia,6,368027758.0,322362578.0,45665180.0,14.17,64
+E3,Panama,ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",15,495955263.0,444067677.0,51887586.0,11.68,65
+E3,Panama,IDN,Indonesia,East Asia & Pacific,13,437823375.0,378820454.0,59002921.0,15.58,66
+E3,Panama,BRA,Brazil,Latin America & Caribbean ,5,475417319.0,415933908.0,59483411.0,14.3,67
+E3,Panama,MYS,Malaysia,East Asia & Pacific,6,268814485.0,208772098.0,60042387.0,28.76,68
+E3,Panama,KOR,"Korea, Rep.",East Asia & Pacific,7,719722094.0,615027054.0,104695040.0,17.02,69
+E3,Panama,CHN,China,East Asia & Pacific,45,6176052634.0,5574968787.0,601083847.0,10.78,70
+E6,Hormuz,SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",16,180744990.0,419023085.0,-238278095.0,-56.87,1
+E6,Hormuz,ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",15,110618633.0,340306979.0,-229688346.0,-67.49,2
+E6,Hormuz,IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",2,16473654.0,119002002.0,-102528348.0,-86.16,3
+E6,Hormuz,JPN,Japan,East Asia & Pacific,50,556281733.0,658655106.0,-102373373.0,-15.54,4
+E6,Hormuz,QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",4,17198958.0,83471294.0,-66272336.0,-79.4,5
+E6,Hormuz,NLD,Netherlands,Europe & Central Asia,6,345943818.0,401794803.0,-55850985.0,-13.9,6
+E6,Hormuz,KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",4,4541583.0,43851256.0,-39309673.0,-89.64,7
+E6,Hormuz,TWN,Taiwan Province of China,,4,195594401.0,225336994.0,-29742593.0,-13.2,8
+E6,Hormuz,HKG,"Hong Kong SAR, China",East Asia & Pacific,1,157110319.0,186783270.0,-29672951.0,-15.89,9
+E6,Hormuz,BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",2,4922818.0,25505288.0,-20582470.0,-80.7,10
+E6,Hormuz,GBR,United Kingdom,Europe & Central Asia,11,121122849.0,136163675.0,-15040826.0,-11.05,11
+E6,Hormuz,BEL,Belgium,Europe & Central Asia,3,218452965.0,231601397.0,-13148432.0,-5.68,12
+E6,Hormuz,RUS,Russian Federation,Europe & Central Asia,7,183408428.0,194881351.0,-11472923.0,-5.89,13
+E6,Hormuz,IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",13,34556016.0,41711923.0,-7155907.0,-17.16,14
+E6,Hormuz,LVA,Latvia,Europe & Central Asia,1,6543622.0,13086301.0,-6542679.0,-50.0,15
+E6,Hormuz,ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",5,22323723.0,28154800.0,-5831077.0,-20.71,16
+E6,Hormuz,GRC,Greece,Europe & Central Asia,4,57092011.0,62383659.0,-5291648.0,-8.48,17
+E6,Hormuz,AUS,Australia,East Asia & Pacific,6,631848668.0,635547309.0,-3698641.0,-0.58,18
+E6,Hormuz,LTU,Lithuania,Europe & Central Asia,1,17868074.0,21160897.0,-3292823.0,-15.56,19
+E6,Hormuz,YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",6,7404217.0,10684823.0,-3280606.0,-30.7,20
+E6,Hormuz,DEU,Germany,Europe & Central Asia,4,164284907.0,167520213.0,-3235306.0,-1.93,21
+E6,Hormuz,PHL,Philippines,East Asia & Pacific,4,38537544.0,41462580.0,-2925036.0,-7.05,22
+E6,Hormuz,IDN,Indonesia,East Asia & Pacific,13,287521852.0,289825745.0,-2303893.0,-0.79,23
+E6,Hormuz,FIN,Finland,Europe & Central Asia,1,2979474.0,4946672.0,-1967198.0,-39.77,24
+E6,Hormuz,FRA,France,Europe & Central Asia,3,79045733.0,80914800.0,-1869067.0,-2.31,25
+E6,Hormuz,MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",1,11834749.0,13097457.0,-1262708.0,-9.64,26
+E6,Hormuz,SWE,Sweden,Europe & Central Asia,1,15599388.0,16859308.0,-1259920.0,-7.47,27
+E6,Hormuz,BGD,Bangladesh,South Asia,1,13580416.0,14779957.0,-1199541.0,-8.12,28
+E6,Hormuz,BGR,Bulgaria,Europe & Central Asia,1,10485211.0,11680615.0,-1195404.0,-10.23,29
+E6,Hormuz,ESP,Spain,Europe & Central Asia,9,228835138.0,229406628.0,-571490.0,-0.25,30
+E6,Hormuz,ROU,Romania,Europe & Central Asia,1,28325134.0,28864997.0,-539863.0,-1.87,31
+E6,Hormuz,ZAF,South Africa,Sub-Saharan Africa ,2,100207209.0,100572604.0,-365395.0,-0.36,32
+E6,Hormuz,DNK,Denmark,Europe & Central Asia,1,3078923.0,3204345.0,-125422.0,-3.91,33
+E6,Hormuz,ERI,Eritrea,Sub-Saharan Africa ,1,399905.0,481068.0,-81163.0,-16.87,34
+E6,Hormuz,MMR,Myanmar,East Asia & Pacific,1,6006639.0,6031505.0,-24866.0,-0.41,35
+E6,Hormuz,IRL,Ireland,Europe & Central Asia,1,9210162.0,8806282.0,403880.0,4.59,36
+E6,Hormuz,SEN,Senegal,Sub-Saharan Africa ,1,11568479.0,11130799.0,437680.0,3.93,37
+E6,Hormuz,JAM,Jamaica,Latin America & Caribbean ,1,6584001.0,6121567.0,462434.0,7.55,38
+E6,Hormuz,DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",1,12476633.0,11465702.0,1010931.0,8.82,39
+E6,Hormuz,AZE,Azerbaijan,Europe & Central Asia,1,4802468.0,3458972.0,1343496.0,38.84,40
+E6,Hormuz,NGA,Nigeria,Sub-Saharan Africa ,1,18849393.0,17503568.0,1345825.0,7.69,41
+E6,Hormuz,SDN,Sudan,Sub-Saharan Africa ,3,11587367.0,10022535.0,1564832.0,15.61,42
+E6,Hormuz,LKA,Sri Lanka,South Asia,1,23291146.0,21623200.0,1667946.0,7.71,43
+E6,Hormuz,ECU,Ecuador,Latin America & Caribbean ,1,10027289.0,7805208.0,2222081.0,28.47,44
+E6,Hormuz,MYS,Malaysia,East Asia & Pacific,6,161875593.0,159292181.0,2583412.0,1.62,45
+E6,Hormuz,KEN,Kenya,Sub-Saharan Africa ,1,21989680.0,18728840.0,3260840.0,17.41,46
+E6,Hormuz,PRT,Portugal,Europe & Central Asia,3,41770439.0,37882613.0,3887826.0,10.26,47
+E6,Hormuz,JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",1,18744707.0,12951259.0,5793448.0,44.73,48
+E6,Hormuz,ARG,Argentina,Latin America & Caribbean ,2,66292729.0,60257051.0,6035678.0,10.02,49
+E6,Hormuz,COL,Colombia,Latin America & Caribbean ,1,25165508.0,17864918.0,7300590.0,40.87,50
+E6,Hormuz,OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",5,102572730.0,94441041.0,8131689.0,8.61,51
+E6,Hormuz,PER,Peru,Latin America & Caribbean ,1,40180820.0,31896805.0,8284015.0,25.97,52
+E6,Hormuz,CIV,Cote d'Ivoire,Sub-Saharan Africa ,1,20214563.0,11173352.0,9041211.0,80.92,53
+E6,Hormuz,MEX,Mexico,Latin America & Caribbean ,4,108419528.0,99335570.0,9083958.0,9.14,54
+E6,Hormuz,TUR,Turkiye,Europe & Central Asia,12,218361638.0,207457235.0,10904403.0,5.26,55
+E6,Hormuz,NOR,Norway,Europe & Central Asia,3,42236035.0,30026325.0,12209710.0,40.66,56
+E6,Hormuz,CAN,Canada,North America,1,83347403.0,64930268.0,18417135.0,28.36,57
+E6,Hormuz,ITA,Italy,Europe & Central Asia,7,144311037.0,125089594.0,19221443.0,15.37,58
+E6,Hormuz,THA,Thailand,East Asia & Pacific,5,141444829.0,121685739.0,19759090.0,16.24,59
+E6,Hormuz,POL,Poland,Europe & Central Asia,3,87423089.0,65371579.0,22051510.0,33.73,60
+E6,Hormuz,BRA,Brazil,Latin America & Caribbean ,5,350308034.0,323226232.0,27081802.0,8.38,61
+E6,Hormuz,PAN,Panama,Latin America & Caribbean ,9,142501682.0,111743400.0,30758282.0,27.53,62
+E6,Hormuz,VNM,Viet Nam,East Asia & Pacific,7,139408612.0,103732320.0,35676292.0,34.39,63
+E6,Hormuz,KOR,"Korea, Rep.",East Asia & Pacific,7,511974681.0,472028721.0,39945960.0,8.46,64
+E6,Hormuz,USA,United States,North America,10,713385925.0,668639117.0,44746808.0,6.69,65
+E6,Hormuz,MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",2,118292378.0,72438499.0,45853879.0,63.3,66
+E6,Hormuz,EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",11,171854474.0,120922028.0,50932446.0,42.12,67
+E6,Hormuz,IND,India,South Asia,6,305361195.0,246400804.0,58960391.0,23.93,68
+E6,Hormuz,SGP,Singapore,East Asia & Pacific,3,709070687.0,613610397.0,95460290.0,15.56,69
+E6,Hormuz,CHN,China,East Asia & Pacific,45,4443178850.0,4209854777.0,233324073.0,5.54,70

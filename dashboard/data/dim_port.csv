@@ -1,0 +1,391 @@
+port_id,port_name,country,country_iso3,continent,latitude,longitude,vessel_count_total,vessel_count_tanker,industry_top1,size_band
+port339,Fangcheng,China,CHN,Asia & Pacific,21.61420534,108.3643393,1968,211.0,Mineral Products,Medium
+port1335,Ube,Japan,JPN,Asia & Pacific,33.94487467,131.2131838,4799,2089.0,Mineral Products,Large
+port563,Khorramshahr,Iran,IRN,Asia & Pacific,30.44360334,48.15439964,154,0.0,Mineral Products,Small
+port834,Nowshahr Port,Iran,IRN,Asia & Pacific,36.65505162,51.50857211,174,10.0,Vegetable Products,Small
+port1069,Qingdao Port,China,CHN,Asia & Pacific,36.02677905,120.2226181,11381,1428.0,Mineral Products,Large
+port23,Alexandria,Egypt,EGY,Africa,31.15536502,29.83759053,3206,376.0,Mineral Products,Large
+port743,Mina Al Ahmadi,Kuwait,KWT,Asia & Pacific,29.0455478,48.14514574,509,481.0,Mineral Products,Small
+port1378,Kitakyushu (Wakamatsu),Japan,JPN,Asia & Pacific,33.91060335,130.8126336,6205,970.0,Mineral Products,Large
+port1070,Dongjiakou,China,CHN,Asia & Pacific,35.60931763,119.763278,2103,713.0,Mineral Products,Medium
+port71,As Suways,Egypt,EGY,Africa,29.95100833,32.53063921,194,94.0,Mineral Products,Small
+port45,Amsterdam,The Netherlands,NLD,Europe,52.41036165,4.819634112,8246,5628.0,Mineral Products,Large
+port1237,Surabaya,Indonesia,IDN,Asia & Pacific,-7.200873409,112.7216675,6104,1080.0,Mineral Products,Large
+port1379,Wakayama-Shimotsu,Japan,JPN,Asia & Pacific,34.18417973,135.1334894,4517,2237.0,Metals,Large
+port1071,Qinzhou,China,CHN,Asia & Pacific,21.67876784,108.6383226,3588,981.0,Mineral Products,Large
+port1072,Qinhuangdao,China,CHN,Asia & Pacific,39.92645539,119.6500066,3049,203.0,Mineral Products,Large
+port1073,Qiwei,China,CHN,Asia & Pacific,31.99831756,120.6176242,5837,1861.0,Mineral Products,Large
+port191,Safaga,Egypt,EGY,Africa,26.72555551,33.9422311,221,3.0,Vegetable Products,Small
+port370,Fuzhou,China,CHN,Asia & Pacific,25.77760491,119.4743241,2718,805.0,Mineral Products,Medium
+port1416,Yokkaichi,Japan,JPN,Asia & Pacific,34.97134904,136.6563083,7678,5895.0,Mineral Products,Large
+port4,Abidjan,Côte d'Ivoire,CIV,Africa,5.283956223,-4.010908317,1508,215.0,Mineral Products,Small
+port192,Port Said,Egypt,EGY,Africa,31.24958629,32.30771942,857,132.0,Mineral Products,Small
+port1105,Rizhao,China,CHN,Asia & Pacific,35.34890965,119.5325575,3069,238.0,Mineral Products,Large
+port1417,Yokohama,Japan,JPN,Asia & Pacific,35.42755553,139.6688123,14372,3370.0,Mineral Products,Large
+port274,Damietta,Egypt,EGY,Africa,31.46213686,31.75947248,2238,150.0,Mineral Products,Medium
+port321,Al Adabiyah,Egypt,EGY,Africa,29.90416291,32.46211563,475,159.0,Mineral Products,Small
+port5,Abu Dhabi,United Arab Emirates,ARE,Asia & Pacific,24.61243288,54.563683,1103,95.0,Mineral Products,Small
+port13,Ajman,United Arab Emirates,ARE,Asia & Pacific,25.41978684,55.45367849,363,28.0,Prepared Foodstuffs & Beverages,Small
+port22,Al Hamriyah LPG Terminal,United Arab Emirates,ARE,Asia & Pacific,25.46752849,55.49501172,1194,979.0,Mineral Products,Small
+port72,Sharjah,United Arab Emirates,ARE,Asia & Pacific,25.36312735,55.37623329,1364,501.0,Mineral Products,Small
+port306,Dubai,United Arab Emirates,ARE,Asia & Pacific,25.27337362,55.290821,1752,389.0,Mineral Products,Medium
+port19,Aqaba,Jordan,JOR,Asia & Pacific,29.45171189,34.95864074,952,115.0,Mineral Products,Small
+port362,Fujairah,United Arab Emirates,ARE,Asia & Pacific,25.20017278,56.35942059,3462,3165.0,Mineral Products,Large
+port512,Jabal Az Zannah-Ruways,United Arab Emirates,ARE,Asia & Pacific,24.12697586,52.71021364,1379,871.0,Mineral Products,Small
+port1188,Shanghai,China,CHN,Asia & Pacific,31.19179536,121.6441968,41093,8308.0,Mineral Products,Large
+port561,Khor Fakkan,United Arab Emirates,ARE,Asia & Pacific,25.35368858,56.36875484,293,178.0,Machinery & Electrical Equipment,Small
+port1189,Shekou (Shenzhen),China,CHN,Asia & Pacific,22.58146762,113.8103377,3509,72.0,Mineral Products,Large
+port744,Jebel Ali,United Arab Emirates,ARE,Asia & Pacific,24.99941947,55.07781687,7734,1373.0,Mineral Products,Large
+port747,Mina Saqr,United Arab Emirates,ARE,Asia & Pacific,25.96728647,56.06305892,1467,116.0,Mineral Products,Small
+port1340,Umm al Qaiwain,United Arab Emirates,ARE,Asia & Pacific,25.58810902,55.58024004,127,0.0,Mineral Products,Small
+port1195,Shougang Jingtang,China,CHN,Asia & Pacific,39.00686524,118.4754927,4800,227.0,Mineral Products,Large
+port20,Al Basrah,Iraq,IRQ,Asia & Pacific,30.55796288,47.79778641,5,0.0,Mineral Products,Small
+port1341,Umm Qasr,Iraq,IRQ,Asia & Pacific,30.1137845,47.90182168,1943,1033.0,Mineral Products,Medium
+port410,Gourd Shanzui,China,CHN,Asia & Pacific,39.53469957,121.2982468,2148,1520.0,Mineral Products,Medium
+port1253,Suzhou (Taicang),China,CHN,Asia & Pacific,31.68751575,121.137616,8374,1641.0,Mineral Products,Large
+port1266,Tangshan (Jingtang),China,CHN,Asia & Pacific,39.23528919,119.0212469,3492,107.0,Mineral Products,Large
+port1297,Tianjin Xin Gang,China,CHN,Asia & Pacific,38.9397259,117.7336149,11678,2190.0,Mineral Products,Large
+port812,New Orleans,United States,USA,North America,29.93003343,-90.13086772,5783,2284.0,Mineral Products,Large
+port38,Altamira,Mexico,MEX,North America,22.48409602,-97.88500212,1692,420.0,Mineral Products,Medium
+port1369,Vladivostok,Russian Federation,RUS,Europe,43.09088665,131.8967883,4051,944.0,Mineral Products,Large
+port487,IJmuiden,The Netherlands,NLD,Europe,52.47671569,4.617278256,3079,1028.0,Mineral Products,Large
+port815,New York-New Jersey,United States,USA,North America,40.63298387,-74.17942126,3883,1099.0,Mineral Products,Large
+port637,Lazaro Cardenas,Mexico,MEX,North America,17.94425213,-102.1843711,1620,241.0,Mineral Products,Small
+port1403,Xiagong,China,CHN,Asia & Pacific,26.56552028,119.7215338,1613,221.0,Mineral Products,Small
+port729,Melbourne,Australia,AUS,Asia & Pacific,-37.82817816,144.9175597,1962,240.0,Mineral Products,Medium
+port699,Manzanillo,Mexico,MEX,North America,19.05626745,-104.2876609,1875,230.0,Mineral Products,Medium
+port1404,Xiamen,China,CHN,Asia & Pacific,24.46593394,118.0205536,7761,512.0,Mineral Products,Large
+port1114,Rotterdam,The Netherlands,NLD,Europe,51.92228121,4.215144967,32584,16990.0,Mineral Products,Large
+port1405,Xiuyu,China,CHN,Asia & Pacific,25.16527891,118.9870449,2353,1368.0,Mineral Products,Medium
+port1409,Yangpu,China,CHN,Asia & Pacific,19.7673758,109.1758947,1801,732.0,Mineral Products,Medium
+port1318,Trieste,Italy,ITA,Europe,45.62262646,13.7898372,1915,476.0,Mineral Products,Medium
+port305,Duba Bulk Plant Tanker Terminal,Saudi Arabia,SAU,Asia & Pacific,27.32760527,35.73491023,77,77.0,Mineral Products,Small
+port1410,Yantai,China,CHN,Asia & Pacific,37.55733184,121.4106202,1925,33.0,Mineral Products,Medium
+port1284,Terneuzen,The Netherlands,NLD,Europe,51.31267679,3.813210078,5581,3159.0,Mineral Products,Large
+port1414,Yantian,China,CHN,Asia & Pacific,22.58487742,114.2935158,3421,221.0,Mineral Products,Large
+port425,Guangzhou (Nansha),China,CHN,Asia & Pacific,23.02754052,113.4836,9654,1902.0,Mineral Products,Large
+port1425,Suzhou (Zhangjiagang),China,CHN,Asia & Pacific,31.97462356,120.4288102,2849,1175.0,Vegetable Products,Medium
+port1426,Zhanjiang,China,CHN,Asia & Pacific,21.21212795,110.4084103,2532,854.0,Mineral Products,Medium
+port1427,Zhapu,China,CHN,Asia & Pacific,30.63688515,121.1568835,2196,844.0,Mineral Products,Medium
+port518,Jeddah,Saudi Arabia,SAU,Asia & Pacific,21.46079659,39.16640594,3555,582.0,Mineral Products,Large
+port1336,Makassar,Indonesia,IDN,Asia & Pacific,-5.11187581,119.4168045,2101,607.0,Mineral Products,Medium
+port1428,Zhouliwang,China,CHN,Asia & Pacific,37.70154909,121.0829932,1930,1037.0,Mineral Products,Medium
+port1370,Vlissingen,The Netherlands,NLD,Europe,51.4561153,3.695779737,4257,2395.0,Mineral Products,Large
+port1429,Zhoushan,China,CHN,Asia & Pacific,30.05635032,122.1008368,6370,3487.0,Mineral Products,Large
+port1358,Veracruz,Mexico,MEX,North America,19.22121795,-96.15433676,2061,434.0,Mineral Products,Medium
+port9,Aden,Yemen,YEM,Asia & Pacific,12.78186553,44.95494325,420,67.0,Vegetable Products,Small
+port18,Hudaydah (Hodeidah),Yemen,YEM,Asia & Pacific,14.8331155,42.94343741,283,61.0,Mineral Products,Small
+port27,Mukalla,Yemen,YEM,Asia & Pacific,14.52061091,49.15123019,149,49.0,Vegetable Products,Small
+port125,Batangas City,Philippines,PHL,Asia & Pacific,13.74477092,121.0239173,2021,1002.0,Mineral Products,Medium
+port220,Casablanca,Morocco,MAR,Africa,33.6066001,-7.578850396,2427,73.0,Mineral Products,Medium
+port224,Cebu,Philippines,PHL,Asia & Pacific,10.31413032,123.9369534,2061,322.0,Mineral Products,Medium
+port281,Davao,Philippines,PHL,Asia & Pacific,7.17898108,125.6594664,1790,302.0,Mineral Products,Medium
+port287,Derince (Izmit-Kocaeli),Türkiye,TUR,Europe,40.75824677,29.77991916,1678,604.0,Mineral Products,Medium
+port816,Newcastle,Australia,AUS,Asia & Pacific,-32.89445588,151.7577471,2196,135.0,Mineral Products,Medium
+port694,Manila,Philippines,PHL,Asia & Pacific,14.59160879,120.8723998,8297,1863.0,Mineral Products,Large
+port1265,Tangier-Mediterranean,Morocco,MAR,Africa,35.87985242,-5.511023901,4177,672.0,Mineral Products,Large
+port408,Göteborg,Sweden,SWE,Europe,57.70859887,11.88959944,3679,1966.0,Mineral Products,Large
+port504,Istanbul,Türkiye,TUR,Europe,40.96999344,28.73553234,9107,2366.0,Mineral Products,Large
+port510,Izmir,Türkiye,TUR,Europe,38.4431577,27.15610909,1434,75.0,Mineral Products,Small
+port735,Mersin,Türkiye,TUR,Europe,36.80918666,34.65352386,3334,389.0,Mineral Products,Large
+port310,Dunkirk,France,FRA,Europe,51.020683,2.266776649,2127,651.0,Mineral Products,Medium
+port805,Nemrut Bay,Türkiye,TUR,Europe,38.75643773,26.93150481,4928,908.0,Mineral Products,Large
+port1139,Samsun,Türkiye,TUR,Europe,41.26087063,36.41526479,2492,328.0,Mineral Products,Medium
+port1280,Tekirdag,Türkiye,TUR,Europe,40.93188863,27.48687073,1646,85.0,Mineral Products,Medium
+port1293,Thessaloníki,Greece,GRC,Europe,40.64127027,22.90726579,1705,424.0,Mineral Products,Medium
+port765,Montoir,France,FRA,Europe,47.30270073,-2.128279076,1472,718.0,Mineral Products,Small
+port1406,Yakacik,Türkiye,TUR,Europe,36.71363081,36.20476888,2707,26.0,Mineral Products,Medium
+port31,Algeciras,Spain,ESP,Europe,36.16592191,-5.414266528,5899,2227.0,Mineral Products,Large
+port141,Belfast,United Kingdom,GBR,Europe,54.62301838,-5.892479602,1691,311.0,Prepared Foodstuffs & Beverages,Medium
+port387,Genova,Italy,ITA,Europe,44.41310049,8.858680068,3399,629.0,Mineral Products,Large
+port395,Gioia Tauro,Italy,ITA,Europe,38.46339878,15.91363921,1692,162.0,Mineral Products,Medium
+port118,Barcelona,Spain,ESP,Europe,41.33797839,2.146489899,4557,1054.0,Mineral Products,Large
+port219,Cartagena,Spain,ESP,Europe,37.57548974,-0.945398357,1675,846.0,Mineral Products,Medium
+port655,Livorno,Italy,ITA,Europe,43.57138602,10.31567022,2828,517.0,Mineral Products,Medium
+port342,Fawley,United Kingdom,GBR,Europe,50.83981228,-1.355244911,1669,1018.0,Mineral Products,Medium
+port343,Felixstowe,United Kingdom,GBR,Europe,51.95411087,1.29314837,1449,128.0,Mineral Products,Small
+port103,Baltimore,United States,USA,North America,39.25976037,-76.5569733,1792,94.0,Mineral Products,Medium
+port795,Napoli,Italy,ITA,Europe,40.83924659,14.27890855,1453,556.0,Mineral Products,Small
+port483,Huelva,Spain,ESP,Europe,37.19312891,-6.914657869,1724,1146.0,Mineral Products,Medium
+port100,Baku Port,Azerbaijan,AZE,Europe,40.28461052,49.73252397,1455,728.0,Mineral Products,Small
+port111,Bangkok,Thailand,THA,Asia & Pacific,13.68350932,100.5725844,6579,3257.0,Mineral Products,Large
+port701,Map Ta Phut,Thailand,THA,Asia & Pacific,12.68571375,101.1421513,4039,3714.0,Mineral Products,Large
+port635,Las Palmas (de Gran Canaria),Spain,ESP,Europe,28.14804985,-15.41136132,4905,1136.0,Mineral Products,Large
+port1004,Ravenna,Italy,ITA,Europe,44.45944499,12.25275668,2275,589.0,Mineral Products,Medium
+port102,Balikpapan,Indonesia,IDN,Asia & Pacific,-1.202534486,116.79598,2349,1275.0,Mineral Products,Medium
+port112,Banjarmasin,Indonesia,IDN,Asia & Pacific,-3.288021408,114.562927,3747,591.0,Mineral Products,Large
+port114,Banten,Indonesia,IDN,Asia & Pacific,-6.016931808,105.9675676,1482,734.0,Mineral Products,Small
+port15,Ako,Japan,JPN,Asia & Pacific,34.74741074,134.3616138,1463,65.0,Wood & Wood Products,Small
+port239,Chiba,Japan,JPN,Asia & Pacific,35.52513992,140.0523392,13509,9275.0,Mineral Products,Large
+port364,Fukuyama,Japan,JPN,Asia & Pacific,34.46287853,133.4385467,5266,501.0,Mineral Products,Large
+port365,Funabashi,Japan,JPN,Asia & Pacific,35.67485206,139.9681077,5058,1435.0,Mineral Products,Large
+port433,Hachinohe,Japan,JPN,Asia & Pacific,40.54513127,141.5108448,2655,745.0,Mineral Products,Medium
+port439,Hakata,Japan,JPN,Asia & Pacific,33.63170193,130.3976497,5762,1460.0,Mineral Products,Large
+port440,Hakodate,Japan,JPN,Asia & Pacific,41.79882813,140.6982447,2029,662.0,Mineral Products,Medium
+port828,El Sokhna,Egypt,EGY,Africa,29.64742882,32.35392159,613,185.0,Mineral Products,Small
+port1271,Tanjung Sekong,Indonesia,IDN,Asia & Pacific,-5.905540925,106.0153659,1461,966.0,Mineral Products,Small
+port24,Jubail,Saudi Arabia,SAU,Asia & Pacific,27.05573014,49.6603903,2195,1417.0,Mineral Products,Medium
+port463,Higashiharima,Japan,JPN,Asia & Pacific,34.73068083,134.8134693,4669,974.0,Mineral Products,Large
+port275,Dammam,Saudi Arabia,SAU,Asia & Pacific,26.47626701,50.19439715,1622,35.0,Mineral Products,Small
+port465,Himeji,Japan,JPN,Asia & Pacific,34.77579915,134.637859,5124,1578.0,Mineral Products,Large
+port304,Duba (Port of Neom),Saudi Arabia,SAU,Asia & Pacific,27.55991231,35.5465967,111,0.0,Mineral Products,Small
+port174,Brisbane,Australia,AUS,Asia & Pacific,-27.40850097,153.1455832,2159,404.0,Mineral Products,Medium
+port999,Leixoes,Portugal,PRT,Europe,41.19448451,-8.697575118,2166,285.0,Mineral Products,Medium
+port466,Hiroshima,Japan,JPN,Asia & Pacific,34.34744658,132.4557751,3497,453.0,Mineral Products,Large
+port468,Hitachi,Japan,JPN,Asia & Pacific,36.45195306,140.6158282,1558,176.0,Mineral Products,Small
+port508,Iwakuni,Japan,JPN,Asia & Pacific,34.20374226,132.2369598,3840,3077.0,Mineral Products,Large
+port528,Kagoshima,Japan,JPN,Asia & Pacific,31.53284272,130.5424733,2282,729.0,Mineral Products,Medium
+port538,Kanda,Japan,JPN,Asia & Pacific,33.82174515,130.9928633,5687,84.0,Mineral Products,Large
+port548,Kashima-Ibaraki,Japan,JPN,Asia & Pacific,35.91656249,140.6899198,6568,3122.0,Mineral Products,Large
+port555,Kawasaki,Japan,JPN,Asia & Pacific,35.50702517,139.7484705,7836,4440.0,Mineral Products,Large
+port567,Kikuma,Japan,JPN,Asia & Pacific,34.05365926,132.8621211,1470,1460.0,Mineral Products,Small
+port575,Kinuura,Japan,JPN,Asia & Pacific,34.87387974,136.9534366,1935,242.0,Mineral Products,Medium
+port578,Kisarazu,Japan,JPN,Asia & Pacific,35.35902147,139.8681078,3179,307.0,Mineral Products,Large
+port581,Kobe,Japan,JPN,Asia & Pacific,34.67293989,135.2293271,10594,2490.0,Mineral Products,Large
+port610,Kure,Japan,JPN,Asia & Pacific,34.22708409,132.5652197,1833,148.0,Mineral Products,Medium
+port611,Kushiro,Japan,JPN,Asia & Pacific,42.99054096,144.351317,1734,615.0,Mineral Products,Medium
+port714,Marugame,Japan,JPN,Asia & Pacific,34.28925968,133.7615703,1933,1490.0,Mineral Products,Medium
+port720,Matsuyama,Japan,JPN,Asia & Pacific,33.81872817,132.6990996,2274,1562.0,Mineral Products,Medium
+port738,Mikawa,Japan,JPN,Asia & Pacific,34.73606977,137.2909093,2678,129.0,Mineral Products,Medium
+port749,Mishima,Japan,JPN,Asia & Pacific,34.00594978,133.5551534,1641,142.0,Wood & Wood Products,Medium
+port752,Mizushima,Japan,JPN,Asia & Pacific,34.50033451,133.7242924,13746,7484.0,Mineral Products,Large
+port780,Muroran,Japan,JPN,Asia & Pacific,42.34609537,140.9719408,1950,569.0,Mineral Products,Medium
+port786,Nagoya,Japan,JPN,Asia & Pacific,35.03618543,136.8500784,16252,4237.0,Mineral Products,Large
+port822,Niigata,Japan,JPN,Asia & Pacific,37.96561578,139.1700329,2038,1016.0,Mineral Products,Medium
+port823,Niihama,Japan,JPN,Asia & Pacific,33.95565623,133.2185304,2331,1376.0,Mineral Products,Medium
+port846,Oita,Japan,JPN,Asia & Pacific,33.25922967,131.6858125,7874,3750.0,Mineral Products,Large
+port850,Onahama,Japan,JPN,Asia & Pacific,36.93593683,140.8835241,1654,638.0,Mineral Products,Medium
+port862,Osaka,Japan,JPN,Asia & Pacific,34.6449306,135.4300262,9214,1140.0,Mineral Products,Large
+port1128,Sakai-Semboku,Japan,JPN,Asia & Pacific,34.5578402,135.4223815,9936,5221.0,Mineral Products,Large
+port1129,Sakaide,Japan,JPN,Asia & Pacific,34.34045119,133.8496122,3099,1696.0,Mineral Products,Large
+port1180,Sendai-Shiogama,Japan,JPN,Asia & Pacific,38.28471956,141.0275541,4010,1570.0,Mineral Products,Large
+port1193,Shimizu,Japan,JPN,Asia & Pacific,35.02052569,138.5038458,3706,1032.0,Mineral Products,Large
+port1304,Tokuyama,Japan,JPN,Asia & Pacific,34.03990671,131.7828868,7272,4345.0,Mineral Products,Large
+port1305,Tokyo,Japan,JPN,Asia & Pacific,35.60607114,139.7925781,9502,738.0,Mineral Products,Large
+port1308,Tomakomai,Japan,JPN,Asia & Pacific,42.63752185,141.723129,5843,2039.0,Mineral Products,Large
+port1324,Tsukumi,Japan,JPN,Asia & Pacific,33.08238663,131.8599519,2609,33.0,Mineral Products,Medium
+port955,Port Hedland,Australia,AUS,Asia & Pacific,-20.33066003,118.5643416,3251,64.0,Mineral Products,Large
+port506,Itaqui,Brazil,BRA,South America,-2.627113568,-44.35349287,1927,414.0,Mineral Products,Medium
+port885,Paranaguá,Brazil,BRA,South America,-25.50523872,-48.51713504,2079,478.0,Vegetable Products,Medium
+port1103,Rio De Janeiro,Brazil,BRA,South America,-22.88267673,-43.19949003,2036,766.0,Mineral Products,Medium
+port1104,Rio Grande,Brazil,BRA,South America,-32.08860546,-52.10246586,1637,288.0,Vegetable Products,Small
+port1160,Santos,Brazil,BRA,South America,-23.91706787,-46.33656353,5258,941.0,Mineral Products,Large
+port787,Nakhodka,Russian Federation,RUS,Europe,42.80369017,132.8873389,1986,772.0,Mineral Products,Medium
+port833,Novorossiysk,Russian Federation,RUS,Europe,44.72345598,37.8087215,4438,1578.0,Mineral Products,Large
+port1095,Ust-Luga,Russian Federation,RUS,Europe,59.68266556,28.40566475,2978,1484.0,Mineral Products,Large
+port1112,Rostov-Na-Donu,Russian Federation,RUS,Europe,47.19478382,39.67937527,3153,717.0,Mineral Products,Large
+port1150,Saint Petersburg,Russian Federation,RUS,Europe,59.89971977,30.11218353,4432,1496.0,Mineral Products,Large
+port484,Huizhou,China,CHN,Asia & Pacific,22.73482063,114.5982287,1858,1593.0,Mineral Products,Medium
+port517,Jiangyin,China,CHN,Asia & Pacific,31.93240385,120.1593407,4978,1743.0,Mineral Products,Large
+port521,Jinzhou,China,CHN,Asia & Pacific,40.77754887,121.0180678,1514,395.0,Mineral Products,Small
+port632,Lanqiao Port,China,CHN,Asia & Pacific,35.11048268,119.35685,3120,1020.0,Mineral Products,Large
+port644,Lianyungang,China,CHN,Asia & Pacific,34.74133017,119.4359663,4210,646.0,Mineral Products,Large
+port951,Port Everglades,United States,USA,North America,26.0810509,-80.12439561,2316,379.0,Mineral Products,Medium
+port653,Lisboa,Portugal,PRT,Europe,38.67789058,-9.120570469,1713,325.0,Mineral Products,Medium
+port792,Nantong,China,CHN,Asia & Pacific,31.9862854,120.8374438,6778,2834.0,Mineral Products,Large
+port824,Ningbo,China,CHN,Asia & Pacific,29.92076897,121.8818408,18455,4945.0,Mineral Products,Large
+port57,Antwerp,Belgium,BEL,Europe,51.27935494,4.317802311,22760,13486.0,Mineral Products,Large
+port393,Ghent,Belgium,BEL,Europe,51.1302898,3.766941707,5598,2738.0,Mineral Products,Large
+port1200,Sines,Portugal,PRT,Europe,37.95680932,-8.83041637,1903,955.0,Mineral Products,Medium
+port1093,Rayong,Thailand,THA,Asia & Pacific,12.65890283,101.3121055,1553,1511.0,Mineral Products,Small
+port1424,Zeebrugge,Belgium,BEL,Europe,51.32626774,3.212225359,4809,668.0,Mineral Products,Large
+port601,Kristiansund,Norway,NOR,Europe,63.10839135,7.75619225,1479,333.0,Mineral Products,Small
+port1005,Porto Di Lido-Venezia,Italy,ITA,Europe,45.45052227,12.24239331,2275,631.0,Mineral Products,Medium
+port75,Asprópirgos,Greece,GRC,Europe,38.02421337,23.59851111,1551,1441.0,Mineral Products,Small
+port322,Eleusis,Greece,GRC,Europe,38.04219308,23.53340774,1793,1146.0,Mineral Products,Medium
+port1197,Laem Chabang,Thailand,THA,Asia & Pacific,13.0887337,100.8999916,5410,314.0,Mineral Products,Large
+port493,Immingham,United Kingdom,GBR,Europe,53.64188521,-0.226276065,5830,1836.0,Mineral Products,Large
+port908,Piraeus,Greece,GRC,Europe,37.95244597,23.60374677,5354,1248.0,Mineral Products,Large
+port1038,Bilbao,Spain,ESP,Europe,43.34131008,-3.045961217,2352,743.0,Mineral Products,Medium
+port309,Dumai,Indonesia,IDN,Asia & Pacific,1.717388504,101.4188235,2583,2082.0,Mineral Products,Medium
+port420,Gresik,Indonesia,IDN,Asia & Pacific,-7.140468238,112.644235,4835,1383.0,Mineral Products,Large
+port573,Hull,United Kingdom,GBR,Europe,53.74056585,-0.263784773,1886,448.0,Mineral Products,Medium
+port514,Tanjung Priok,Indonesia,IDN,Asia & Pacific,-6.100544627,106.9054876,9315,1361.0,Mineral Products,Large
+port760,Mongstad,Norway,NOR,Europe,60.82173558,5.044241787,1903,1210.0,Mineral Products,Medium
+port87,Bahia De Las Minas,Panama,PAN,North America,9.389723107,-79.82035594,216,182.0,Mineral Products,Small
+port875,Palembang,Indonesia,IDN,Asia & Pacific,-2.986159534,104.8251794,2568,989.0,Mineral Products,Medium
+port881,Panjang,Indonesia,IDN,Asia & Pacific,-5.493013574,105.3301717,1986,765.0,Mineral Products,Medium
+port1137,Samarinda,Indonesia,IDN,Asia & Pacific,-0.551281498,117.1922256,2380,229.0,Mineral Products,Medium
+port1178,Sekupang,Indonesia,IDN,Asia & Pacific,1.130810535,103.9555474,1648,635.0,Mineral Products,Medium
+port133,Bayuquan,China,CHN,Asia & Pacific,40.26513,122.0668421,3819,655.0,Mineral Products,Large
+port519,Shoaiba,Saudi Arabia,SAU,Asia & Pacific,20.65258296,39.54249452,113,113.0,Mineral Products,Small
+port154,Huanghua,China,CHN,Asia & Pacific,38.32313123,117.8672445,4356,293.0,Mineral Products,Large
+port73,Ashdod,Israel,ISR,Asia & Pacific,31.83630909,34.66849998,2187,63.0,Mineral Products,Medium
+port526,Juaymah,Saudi Arabia,SAU,Asia & Pacific,26.80319051,49.97698013,921,920.0,Mineral Products,Small
+port43,Amirabad Port,Iran,IRN,Asia & Pacific,36.85068189,53.365271129999996,501,13.0,Vegetable Products,Small
+port74,Ashkelon,Israel,ISR,Asia & Pacific,31.64077392,34.53913441,50,26.0,Vegetable Products,Small
+port570,Yanbu (King Fahd Port),Saudi Arabia,SAU,Asia & Pacific,23.95087468,38.27170365,1424,1323.0,Mineral Products,Small
+port58,Bandar-e Anzali,Iran,IRN,Asia & Pacific,37.47515153,49.46995908,415,17.0,Mineral Products,Small
+port664,Los Angeles-Long Beach,United States,USA,North America,33.75569193,-118.2437881,3793,973.0,Mineral Products,Large
+port1081,Rabigh,Saudi Arabia,SAU,Asia & Pacific,22.63873353,39.05376029,400,388.0,Mineral Products,Small
+port228,Changzhou,China,CHN,Asia & Pacific,31.9742313,119.9982754,1468,1044.0,Mineral Products,Small
+port105,Bandar-E Pars Terminal,Iran,IRN,Asia & Pacific,27.56361956,52.51242998,476,202.0,Mineral Products,Small
+port361,Fremantle,Australia,AUS,Asia & Pacific,-32.15203252,115.7705242,1440,272.0,Mineral Products,Small
+port1088,Ras Al Mishab,Saudi Arabia,SAU,Asia & Pacific,27.88827937,48.81709477,17,16.0,Mineral Products,Small
+port106,Bandar Shahid Rajaee,Iran,IRN,Asia & Pacific,27.13960482,56.06282679,958,144.0,Mineral Products,Small
+port435,Haifa,Israel,ISR,Asia & Pacific,32.81051127,35.0350231,2765,313.0,Mineral Products,Medium
+port1089,Ras Al-Khair,Saudi Arabia,SAU,Asia & Pacific,27.54005494,49.18719288,288,97.0,Mineral Products,Small
+port1091,Ras Tanura,Saudi Arabia,SAU,Asia & Pacific,26.67168923,50.12291543,672,672.0,Mineral Products,Small
+port107,Bandar Abbas,Iran,IRN,Asia & Pacific,27.14750008,56.20294512,278,67.0,Vegetable Products,Small
+port273,Dalian,China,CHN,Asia & Pacific,38.9870355,121.770301,6968,2036.0,Mineral Products,Large
+port398,Gladstone,Australia,AUS,Asia & Pacific,-23.81907969,151.2155277,1817,523.0,Mineral Products,Medium
+port1408,Yanbu (Yanbu city),Saudi Arabia,SAU,Asia & Pacific,24.07715154,38.07030618,165,30.0,Mineral Products,Small
+port108,Bandar Khomeini,Iran,IRN,Asia & Pacific,30.4356647,49.06761425,508,57.0,Mineral Products,Small
+port25,Shuwaikh,Kuwait,KWT,Asia & Pacific,29.35210588,47.92389677,625,14.0,Mineral Products,Small
+port196,Bushehr,Iran,IRN,Asia & Pacific,28.99153747,50.83467263,363,47.0,Mineral Products,Small
+port226,Chabahar,Iran,IRN,Asia & Pacific,25.2960398,60.61107983,83,23.0,Vegetable Products,Small
+port1170,Savannah,United States,USA,North America,32.10402454,-81.10052022,2274,254.0,Mineral Products,Medium
+port101,Balboa,Panama,PAN,North America,8.95532195,-79.56547193,2348,589.0,Mineral Products,Medium
+port230,Charco Azul,Panama,PAN,North America,8.206367894,-82.87824453,101,101.0,Mineral Products,Small
+port240,Chiriquí Grande,Panama,PAN,North America,8.954239787,-82.12102129,109,109.0,Mineral Products,Small
+port1214,South Louisiana,United States,USA,North America,30.12379526,-90.86781072,2450,1166.0,Mineral Products,Medium
+port700,Manzanillo,Panama,PAN,North America,9.367894427,-79.88215481,2312,172.0,Mineral Products,Medium
+port1035,Colon,Panama,PAN,North America,9.373324629,-79.87879174,1035,190.0,Mineral Products,Small
+port928,Porsgrunn,Norway,NOR,Europe,59.11512823,9.595305249,1551,631.0,Mineral Products,Small
+port1037,Puerto Cristobal,Panama,PAN,North America,9.345538334,-79.90654356,997,223.0,Mineral Products,Small
+port67,Aarhus,Denmark,DNK,Europe,56.15113463,10.2292507,1610,306.0,Wood & Wood Products,Small
+port1045,Callao,Peru,PER,South America,-12.04730879,-77.14023094,2157,273.0,Mineral Products,Medium
+port1350,Vancouver,Canada,CAN,North America,49.28996399,-123.0289044,2054,268.0,Mineral Products,Medium
+port654,Liverpool,United Kingdom,GBR,Europe,53.42928626,-3.009155853,2257,659.0,Wood & Wood Products,Medium
+port658,London,United Kingdom,GBR,Europe,51.48682241,0.154356441,2148,869.0,Mineral Products,Medium
+port1153,Santa Cruz De Tenerife,Spain,ESP,Europe,28.47777935,-16.23572334,1684,409.0,Mineral Products,Medium
+port231,Charleston,United States,USA,North America,32.8992962,-79.92115799,1754,155.0,Mineral Products,Medium
+port659,London Gateway,United Kingdom,GBR,Europe,51.51025908,0.516336392,1931,106.0,Mineral Products,Medium
+port1277,Tarragona,Spain,ESP,Europe,41.10257906,1.202306235,2106,1170.0,Mineral Products,Medium
+port264,Corpus Christi,United States,USA,North America,27.84122725,-97.37990791,1723,1454.0,Mineral Products,Medium
+port218,Cartagena,Colombia,COL,South America,10.33500602,-75.51291158,3462,611.0,Mineral Products,Large
+port1348,Valencia,Spain,ESP,Europe,39.44220953,-0.322345205,3897,246.0,Mineral Products,Large
+port1216,Southampton,United Kingdom,GBR,Europe,50.90206161,-1.429531609,2026,199.0,Mineral Products,Medium
+port1279,Teesport,United Kingdom,GBR,Europe,54.60371827,-1.149996819,2607,1163.0,Mineral Products,Medium
+port481,Houston (US-TX),United States,USA,North America,29.72023114,-95.13978774,7358,5014.0,Mineral Products,Large
+port1298,Tilbury,United Kingdom,GBR,Europe,51.45852614,0.34246757,1558,92.0,Mineral Products,Small
+port213,Dung Quat,Vietnam,VNM,Asia & Pacific,15.40466501,108.8018653,1657,950.0,Mineral Products,Medium
+port269,Da Nang,Vietnam,VNM,Asia & Pacific,16.11513801,108.2296467,1549,76.0,Mineral Products,Small
+port434,Hai Phong,Vietnam,VNM,Asia & Pacific,20.84406939,106.7474848,7340,1493.0,Mineral Products,Large
+port903,Cai Mep,Vietnam,VNM,Asia & Pacific,10.57169836,107.02606,4183,812.0,Mineral Products,Large
+port1291,Saigon,Vietnam,VNM,Asia & Pacific,10.73624058,106.766152,9332,1492.0,Mineral Products,Large
+port311,Durban,South Africa,ZAF,Africa,-29.88212961,31.02302243,2506,648.0,Mineral Products,Medium
+port1099,Richards Bay,South Africa,ZAF,Africa,-28.79239882,32.03937272,1472,231.0,Mineral Products,Small
+port380,Gdansk,Poland,POL,Europe,54.37579704,18.69364423,3059,822.0,Mineral Products,Large
+port381,Gdynia,Poland,POL,Europe,54.53556218,18.52451098,2495,365.0,Mineral Products,Medium
+port1246,Szczecin,Poland,POL,Europe,53.43782148,14.5872664,2066,333.0,Mineral Products,Medium
+port238,Keelung,Taiwan Province of China,TWN,Asia & Pacific,25.14717994,121.7520059,3510,197.0,Mineral Products,Large
+port541,Kaohsiung,Taiwan Province of China,TWN,Asia & Pacific,22.5615278,120.3226847,13044,2145.0,Mineral Products,Large
+port1252,Taichung,Taiwan Province of China,TWN,Asia & Pacific,24.25457118,120.5049668,5808,1094.0,Mineral Products,Large
+port1261,Taipei,Taiwan Province of China,TWN,Asia & Pacific,25.15663144,121.3807189,2782,236.0,Mineral Products,Medium
+port985,Le Havre,France,FRA,Europe,49.47206132,0.209381547,3720,1426.0,Mineral Products,Large
+port241,Chittagong,Bangladesh,BGD,Asia & Pacific,22.2812458,91.81385427,2330,440.0,Mineral Products,Medium
+port474,Hong Kong,Hong Kong SAR,HKG,Asia & Pacific,22.33510926,114.0966519,16306,1926.0,Mineral Products,Large
+port1203,Sitrah,Bahrain,BHR,Asia & Pacific,26.18935646,50.66794163,1495,490.0,Mineral Products,Small
+port254,Colombo,Sri Lanka,LKA,Asia & Pacific,6.949982173,79.8397869,3918,322.0,Mineral Products,Large
+port757,Mombasa,Kenya,KEN,Africa,-4.048091983,39.6344671,1444,290.0,Mineral Products,Small
+port260,Constantza,Romania,ROU,Europe,44.13174253,28.64843862,3440,546.0,Mineral Products,Large
+port1059,San Martin,Argentina,ARG,South America,-32.65666374,-60.75037431,1575,446.0,Vegetable Products,Small
+port1108,Rosario,Argentina,ARG,South America,-33.04856538,-60.57348089,1794,538.0,Vegetable Products,Medium
+port193,Burgas,Bulgaria,BGR,Europe,42.46948481,27.48226628,1513,465.0,Mineral Products,Small
+port579,Klaipeda,Lithuania,LTU,Europe,55.6842213,21.13812098,3476,620.0,Mineral Products,Large
+port235,Chennai (Madras),India,IND,Asia & Pacific,13.10046724,80.29425074,1511,454.0,Mineral Products,Small
+port442,Haldia,India,IND,Asia & Pacific,22.0577906,88.10419444,1433,461.0,Mineral Products,Small
+port540,Kandla,India,IND,Asia & Pacific,23.0091192,70.21565487,1967,799.0,Mineral Products,Medium
+port776,Mumbai-Jawaharlal Nehru (Nhava Sheva),India,IND,Asia & Pacific,18.91732276,72.93965039,6559,1502.0,Mineral Products,Large
+port777,Mundra,India,IND,Asia & Pacific,22.76296998,69.6220188,2815,214.0,Mineral Products,Medium
+port1367,Visakhapatnam,India,IND,Asia & Pacific,17.65545047,83.23140922,1850,342.0,Mineral Products,Medium
+port988,Port of Sohar,Oman,OMN,Asia & Pacific,24.51168743,56.6127179,1967,624.0,Mineral Products,Medium
+port1068,Qalhat LNG Terminal,Oman,OMN,Asia & Pacific,22.65195684,59.41585249,162,120.0,Mineral Products,Small
+port751,Massawa,Eritrea,ERI,Africa,15.59947972,39.46163976,96,13.0,Prepared Foodstuffs & Beverages,Small
+port426,Guayaquil,Ecuador,ECU,South America,-2.261145668,-79.91891512,1895,549.0,Mineral Products,Medium
+port572,Kingston,Jamaica,JAM,North America,17.98290381,-76.80443675,2418,320.0,Mineral Products,Medium
+port1086,Yangon,Myanmar,MMR,Asia & Pacific,16.71604961,96.21277607,1498,492.0,Mineral Products,Small
+port977,Port Sudan,Sudan,SDN,Africa,19.603933,37.23334445,535,128.0,Mineral Products,Small
+port597,Kotka,Finland,FIN,Europe,60.46241713,26.92644204,1576,133.0,Wood & Wood Products,Small
+port1172,Suakin,Sudan,SDN,Africa,19.1159604,37.34948178,283,10.0,Mineral Products,Small
+port1090,Ras Laffan,Qatar,QAT,Asia & Pacific,25.90850676,51.59049926,1790,1634.0,Mineral Products,Medium
+port1117,Al Ruwais,Qatar,QAT,Asia & Pacific,26.14559103,51.20530511,66,1.0,Mineral Products,Small
+port1342,Doha-Umm Said,Qatar,QAT,Asia & Pacific,24.96358831,51.56713164,1078,406.0,Mineral Products,Small
+port1182,Serangoon Harbor,Singapore,SGP,Asia & Pacific,1.358261773,104.0345309,3165,1826.0,Mineral Products,Large
+port1201,Singapore,Singapore,SGP,Asia & Pacific,1.271989257,103.7074816,44369,26277.0,Mineral Products,Large
+port523,Johor,Malaysia,MYS,Asia & Pacific,1.457450535,103.9199042,4273,2462.0,Mineral Products,Large
+port307,Dublin,Ireland,IRL,Europe,53.34632538,-6.204935593,2362,496.0,Mineral Products,Medium
+port603,Kuantan,Malaysia,MYS,Asia & Pacific,3.981726241,103.3931808,1646,796.0,Mineral Products,Medium
+port270,Daesan,Korea,KOR,Asia & Pacific,37.01322694,126.4036728,3590,3121.0,Mineral Products,Large
+port432,Gwangyang (Kwangyang),Korea,KOR,Asia & Pacific,34.87669716,127.7165533,9586,4548.0,Mineral Products,Large
+port494,Incheon,Korea,KOR,Asia & Pacific,37.44435778,126.6200824,6873,1763.0,Mineral Products,Large
+port960,Port Klang,Malaysia,MYS,Asia & Pacific,2.972594826,101.3403063,11273,2444.0,Mineral Products,Large
+port1100,Riga,Latvia,LVA,Europe,57.01806495,24.08662097,2683,274.0,Mineral Products,Medium
+port1062,Penang,Malaysia,MYS,Asia & Pacific,5.379749741,100.3899815,1789,619.0,Mineral Products,Medium
+port915,Pohang,Korea,KOR,Asia & Pacific,36.03523852,129.4087348,2234,87.0,Mineral Products,Medium
+port1065,Busan,Korea,KOR,Asia & Pacific,35.08955067,128.9385952,19994,3443.0,Mineral Products,Large
+port1067,Pyeongtaek,Korea,KOR,Asia & Pacific,36.97512759,126.7846279,5022,977.0,Mineral Products,Large
+port1269,Tanjung Pelepas,Malaysia,MYS,Asia & Pacific,1.349982803,103.5464032,5473,1489.0,Mineral Products,Large
+port1338,Ulsan,Korea,KOR,Asia & Pacific,35.48647294,129.3780838,11795,8643.0,Mineral Products,Large
+port272,Dakar,Senegal,SEN,Africa,14.6834604,-17.42610193,1505,254.0,Mineral Products,Small
+port626,Lagos,Nigeria,NGA,Africa,6.447337,3.334134321,2054,817.0,Mineral Products,Medium
+port711,Marsaxlokk,Malta,MLT,Europe,35.821634,14.53796169,2548,933.0,Mineral Products,Medium
+port294,Djibouti,Djibouti,DJI,Africa,11.59746443,43.10371866,1296,269.0,Vegetable Products,Small
+port745,Port Sultan Qaboos,Oman,OMN,Asia & Pacific,23.62884171,58.56595296,94,54.0,Mineral Products,Small
+port168,Bremerhaven,Germany,DEU,Europe,53.54944124,8.555056667,4555,367.0,Mineral Products,Large
+port746,Salalah,Oman,OMN,Asia & Pacific,16.94229498,54.0083198,1645,187.0,Mineral Products,Medium
+port179,Brunsbuettel,Germany,DEU,Europe,53.90367488,9.185432327,2629,987.0,Mineral Products,Medium
+port984,Duqm,Oman,OMN,Asia & Pacific,19.67066724,57.71736119,332,135.0,Mineral Products,Small
+port446,Hamburg,Germany,DEU,Europe,53.51640056,9.964294338,6740,1414.0,Mineral Products,Large
+port1111,Rostock,Germany,DEU,Europe,54.13941739,12.11018087,2140,423.0,Mineral Products,Medium
+port2010,Azov,Russian Federation,RUS,Europe,47.1194455879615,39.3816632115377,1555,117.0,,Small
+port2012,Khalifa Bin Salman,Bahrain,BHR,Asia & Pacific,26.2546428806082,50.6789666064565,1,0.0,,Small
+port2016,Eilat,Israel,ISR,Asia & Pacific,29.5318039070984,34.9422234742842,76,0.0,,Small
+port2017,Moji,Japan,JPN,Asia & Pacific,33.9568605158736,130.985351393628,2119,254.0,,Medium
+port2025,Khalifa Port,United Arab Emirates,ARE,Asia & Pacific,24.8063011338021,54.6931452546069,2299,95.0,,Medium
+port2026,Hamad Port,Qatar,QAT,Asia & Pacific,25.0199084210527,51.6189139089543,1248,3.0,,Small
+port2027,Shanghai (Yangshan),China,CHN,Asia & Pacific,30.6150855074278,122.074785341805,5266,489.0,,Large
+port2028,Mawan,China,CHN,Asia & Pacific,22.4789636055732,113.873818471647,4187,77.0,,Large
+port2031,King Abdullah Port,Saudi Arabia,SAU,Asia & Pacific,22.5180255857748,39.0951887006265,751,4.0,,Small
+port2034,Yarimca,Türkiye,TUR,Europe,40.7608107893611,29.7488694654866,2786,1012.0,,Medium
+port2036,Siam Seaport,Thailand,THA,Asia & Pacific,13.1198552915062,100.889379400773,4572,2911.0,,Large
+port2037,Diliskelesi,Türkiye,TUR,Europe,40.7678043374208,29.5283064825096,4301,2058.0,,Large
+port2040,Naha,Japan,JPN,Asia & Pacific,26.2326412690527,127.66954585426,1727,88.0,,Medium
+port2043,Borusan,Türkiye,TUR,Europe,40.4131247962243,29.0881976177508,1875,14.0,,Medium
+port2044,El Dekheila,Egypt,EGY,Africa,31.14295533289,29.8103749314518,1615,163.0,,Small
+port2048,Almirante,Panama,PAN,North America,9.28642792699186,-82.3897241224871,100,0.0,,Small
+port2049,Ambarli,Türkiye,TUR,Europe,40.965797949643,28.6729728083661,3490,200.0,,Large
+port2057,Hibikinada,Japan,JPN,Asia & Pacific,33.941937840797,130.795011704055,1603,77.0,,Small
+port2060,Mina Salman,Bahrain,BHR,Asia & Pacific,26.1915358163903,50.6100103379679,113,2.0,,Small
+port2067,Shuaiba,Kuwait,KWT,Asia & Pacific,29.0394783129701,48.1670519806477,1345,289.0,,Small
+port2074,Jazan,Saudi Arabia,SAU,Asia & Pacific,16.8797436617626,42.5430314066133,16,0.0,,Small
+port2085,Cat Lai (Saigon New Port),Vietnam,VNM,Asia & Pacific,10.7683557993276,106.802314203887,4635,172.0,,Large
+port2217,Ras Al Khafji,Saudi Arabia,SAU,Asia & Pacific,28.4147323996188,48.5244701173789,0,0.0,,Small
+port2235,Zirku Island,United Arab Emirates,ARE,Asia & Pacific,24.8851758085943,53.0746754938844,139,0.0,,Small
+port2129,Sidi Kerir,Egypt,EGY,Africa,31.0958825329663,29.6187321299824,365,365.0,,Small
+port2112,Zhuhai,China,CHN,Asia & Pacific,21.9493590971629,113.200731191862,2414,1374.0,,Medium
+port2130,Ras Gharib,Egypt,EGY,Africa,28.3445642535532,33.1097191315154,0,0.0,,Small
+port2131,Zeit Bay,Egypt,EGY,Africa,27.8161621640394,33.5801485093014,4,4.0,,Small
+port2132,Ras Shukheir,Egypt,EGY,Africa,28.1285102857574,33.2826172757473,0,0.0,,Small
+port2164,Kharg Island,Iran,IRN,Asia & Pacific,29.2430727915583,50.335074434646,91,75.0,,Small
+port2165,Lavan,Iran,IRN,Asia & Pacific,26.7905436961137,53.3501575546447,53,52.0,,Small
+port2108,Hadera,Israel,ISR,Asia & Pacific,32.4710776765136,34.8798724076142,35,0.0,,Small
+port2200,Taboguilla,Panama,PAN,North America,8.8088374617976,-79.5576068221251,2330,1553.0,,Medium
+port2219,Salif,Yemen,YEM,Asia & Pacific,15.3169166182557,42.6736742475775,70,0.0,,Small
+port2218,Shuqaiq,Saudi Arabia,SAU,Asia & Pacific,17.6283957836864,42.0779551591398,33,32.0,,Small
+port2225,Bashayer,Sudan,SDN,Africa,19.3907845405067,37.3178703686159,236,162.0,,Small
+port2236,Jebel Dhanna,United Arab Emirates,ARE,Asia & Pacific,24.174505328853,52.5910418293556,144,0.0,,Small
+port2237,Das Island,United Arab Emirates,ARE,Asia & Pacific,25.1459398379326,52.8754554358407,335,162.0,,Small
+port2263,Ash Shihr,Yemen,YEM,Asia & Pacific,14.6944993583033,49.5436480987972,2,2.0,,Small
+port2264,Rudum Terminal,Yemen,YEM,Asia & Pacific,13.9931436850754,47.914459003825,6,6.0,,Small
+port2245,Ras Isa Terminal,Yemen,YEM,Asia & Pacific,15.2506749411968,42.6176409513343,29,29.0,,Small
+port2109,Mokha,Yemen,YEM,Asia & Pacific,13.2999773445722,43.2338128020907,0,0.0,,Small
+port2189,Pengerang,Malaysia,MYS,Asia & Pacific,1.3409833539977,104.161861035667,2094,1963.0,,Medium
+port2283,Moerdijk,The Netherlands,NLD,Europe,51.68192262470657,4.580214707102393,3597,1898.0,,Large
+port2348,Xieqiao,China,CHN,Asia & Pacific,32.04257956163418,120.39983483323337,1533,300.0,,Small
+port2352,Zhenjiang New Area,China,CHN,Asia & Pacific,32.20101824006198,119.63932374760748,2623,797.0,,Medium
+port2381,Dongguan LNG Terminal,China,CHN,Asia & Pacific,22.950090353838224,113.55846369487617,1922,1895.0,,Medium
+port2392,Yemen LNG Terminal,Yemen,YEM,Asia & Pacific,13.980059591578499,48.177455343879174,0,0.0,,Small
+port2401,Guangzhou (Huangpu),China,CHN,Asia & Pacific,23.043240016366546,113.51257145262622,3347,532.0,,Large
+port2405,Nghi Son,Vietnam,VNM,Asia & Pacific,19.347948207291083,105.81027032080799,1874,702.0,,Medium
+fso101,Israel - Offshore Oil Terminal 1,Israel,ISR,Asia & Pacific,33.20299999999998,34.283000000000015,2,1.0,,Small
+fso151,Oman - Offshore Oil Terminal 1,Oman,OMN,Asia & Pacific,19.918000000000013,58.080000000000005,16,16.0,,Small
+fso158,Saudi Arabia - Offshore Oil Terminal 1,Saudi Arabia,SAU,Asia & Pacific,28.16699999999999,49.916999999999994,0,0.0,,Small
+fso161,Singapore - Offshore Oil Terminal 1,Singapore,SGP,Asia & Pacific,1.2350384776679677,103.57171135573515,1661,1638.0,,Medium
+port2477,Abadan,Iran,IRN,Asia & Pacific,30.332150759313542,48.27775739385089,0,0.0,,Small
+port2478,Bahregan,Iran,IRN,Asia & Pacific,29.832803889581644,50.25193205108165,0,0.0,,Small
+port2479,Basrah Oil Terminal,Iraq,IRQ,Asia & Pacific,29.681608480330027,48.824837389348225,0,0.0,,Small
+port2482,Egyptian LNG Terminal,Egypt,EGY,Africa,31.36463682625328,30.310526699040828,0,0.0,,Small
+port2486,Jask,Iran,IRN,Asia & Pacific,25.65683066460673,57.768566432065185,0,0.0,,Small
+port2493,Mina Al Zour,Kuwait,KWT,Asia & Pacific,28.709723935656893,48.39148159230054,0,0.0,,Small

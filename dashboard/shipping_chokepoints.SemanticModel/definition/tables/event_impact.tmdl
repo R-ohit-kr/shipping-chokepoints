@@ -1,0 +1,96 @@
+/// Size of each drop.
+table event_impact
+	lineageTag: f91350b2-9db7-5f8a-899d-91da27b6ab21
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: 945258fe-e9b0-5a73-a703-33ddead4fcfd
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event
+		dataType: string
+		lineageTag: 5c938146-1521-5e29-909f-0701be5351ab
+		summarizeBy: none
+		sourceColumn: event
+
+	column chokepoint
+		dataType: string
+		lineageTag: e67efaef-bbf8-54c8-809b-e5b1eaac8742
+		summarizeBy: none
+		sourceColumn: chokepoint
+
+	column start_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 1c30bdea-56a0-5eaa-bafe-10fd12ad9514
+		summarizeBy: none
+		sourceColumn: start_date
+
+	column drop_start_rel_day
+		dataType: int64
+		formatString: 0
+		lineageTag: 87e3c3a4-5528-5059-a922-0f33817eca9d
+		summarizeBy: none
+		sourceColumn: drop_start_rel_day
+
+	column drop_start_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 0601038d-4008-5ff6-a0ec-ab83bd882158
+		summarizeBy: none
+		sourceColumn: drop_start_date
+
+	column baseline_ships_per_day
+		dataType: double
+		formatString: 0
+		lineageTag: 0cf25517-adaa-5119-8b33-5572cea458b9
+		summarizeBy: none
+		sourceColumn: baseline_ships_per_day
+
+	column actual_ships_per_day_d30_90
+		dataType: double
+		lineageTag: e4b24240-7d39-58fa-9a12-e21094b14c21
+		summarizeBy: none
+		sourceColumn: actual_ships_per_day_d30_90
+
+	column pct_transits_d30_90
+		dataType: double
+		formatString: 0.0
+		lineageTag: 5971ff9a-a047-5f65-9ea4-e2db83012123
+		summarizeBy: none
+		sourceColumn: pct_transits_d30_90
+
+	column pct_tonnes_d30_90
+		dataType: double
+		formatString: 0.0
+		lineageTag: cfb00896-358c-5f22-b028-f391c6935721
+		summarizeBy: none
+		sourceColumn: pct_tonnes_d30_90
+
+	column worst_pct_28d
+		dataType: double
+		formatString: 0.0
+		lineageTag: f22c1542-7fcf-561d-8bf7-ede7b1944e54
+		summarizeBy: none
+		sourceColumn: worst_pct_28d
+
+	column worst_pct_7d
+		dataType: double
+		formatString: 0.0
+		lineageTag: 03fb8291-1085-5e4d-ad86-51c1454cb471
+		summarizeBy: none
+		sourceColumn: worst_pct_7d
+
+	partition event_impact = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\event_impact.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event", "chokepoint", "start_date", "drop_start_rel_day", "drop_start_date", "baseline_ships_per_day", "actual_ships_per_day_d30_90", "pct_transits_d30_90", "pct_tonnes_d30_90", "worst_pct_28d", "worst_pct_7d"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event", type text}, {"chokepoint", type text}, {"start_date", type date}, {"drop_start_rel_day", Int64.Type}, {"drop_start_date", type date}, {"baseline_ships_per_day", type number}, {"actual_ships_per_day_d30_90", type number}, {"pct_transits_d30_90", type number}, {"pct_tonnes_d30_90", type number}, {"worst_pct_28d", type number}, {"worst_pct_7d", type number}}, "en-US")
+				in
+				    Typed
+

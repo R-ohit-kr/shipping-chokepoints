@@ -1,0 +1,29 @@
+chokepoint_id,ships_per_day_last_28d,baseline_per_day,pct_vs_baseline,chokepoint_name,latitude,longitude
+chokepoint28,0.32,30.59,-98.95,Kerch Strait,45.27,36.54
+chokepoint6,2.71,66.71,-95.93,Strait of Hormuz,26.3,56.86
+chokepoint4,27.18,61.55,-55.85,Bab el-Mandeb Strait,12.79,43.35
+chokepoint3,44.39,99.16,-55.23,Bosporus Strait,41.17,29.09
+chokepoint1,44.46,63.04,-29.46,Suez Canal,30.59,32.44
+chokepoint16,8.43,11.88,-29.02,Ombai Strait,-8.4,125.09
+chokepoint13,31.61,40.7,-22.33,Tsugaru Strait,41.33,140.35
+chokepoint12,191.29,235.25,-18.69,Korea Strait,34.13,129.21
+chokepoint2,27.71,33.88,-18.19,Panama Canal,9.12,-79.77
+chokepoint10,40.5,48.59,-16.65,Oresund Strait,55.51,12.85
+chokepoint17,153.36,180.68,-15.12,Bohai Strait,38.37,120.9
+chokepoint11,222.21,249.45,-10.92,Taiwan Strait,24.72,119.83
+chokepoint18,8.61,9.11,-5.49,Torres Strait,-9.86,142.25
+chokepoint23,14.39,14.84,-3.01,Windward Passage,19.99,-73.7
+chokepoint20,54.04,55.46,-2.58,Makassar Strait,0.35,119.26
+chokepoint8,132.46,133.96,-1.12,Gibraltar Strait,35.94,-5.75
+chokepoint9,166.25,167.32,-0.64,Dover Strait,51.03,1.51
+chokepoint25,12.93,12.77,1.26,Balabac Strait,7.41,117.11
+chokepoint15,38.39,36.66,4.72,Lombok Strait,-8.42,115.8
+chokepoint21,3.93,3.71,5.77,Magellan Strait,-52.64,-69.59
+chokepoint22,49.0,44.5,10.11,Yucatan Channel,21.82,-85.65
+chokepoint19,32.04,28.82,11.15,Sunda Strait,-5.97,105.78
+chokepoint24,11.57,10.36,11.72,Mona Passage,18.45,-67.71
+chokepoint27,53.93,46.91,14.96,Mindoro Strait,12.47,120.4
+chokepoint5,220.68,190.05,16.11,Malacca Strait,1.52,102.67
+chokepoint14,100.25,69.66,43.91,Luzon Strait,20.49,121.35
+chokepoint7,70.36,43.2,62.88,Cape of Good Hope,-34.93,20.88
+chokepoint26,0.54,0.25,114.29,Bering Strait,65.97,-165.55

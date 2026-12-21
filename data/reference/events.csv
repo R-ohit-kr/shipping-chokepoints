@@ -1,0 +1,9 @@
+event_id,event_name,event_type,start_date,end_date,study_anchor,short_name,date_checked,source_name,source_url,notes
+E1,Red Sea attacks begin (Galaxy Leader seized),conflict,2023-11-19,,0,,yes,US MARAD advisory 2023-005A,https://www.maritime.dot.gov/msci/2023-005a-red-sea-hijacking,First Houthi attack on a merchant ship
+E2,Red Sea crisis: big carriers pause Red Sea routes,conflict,2023-12-15,,1,Red Sea,yes,Crisis24 alert on Maersk and Hapag-Lloyd pause (Dec 2023),https://crisis24.garda.com/alerts/2023/12/arabian-peninsula-maersk-and-hapag-lloyd-pause-red-sea-transits-dec-15-due-to-attacks-against-vessels-update-4,Day the mass rerouting started; used as the event study start
+E3,Panama Canal drought: daily transits capped at 32,drought,2023-07-30,2024-08-01,1,Panama,yes,gCaptain (Jul 25 2023),https://gcaptain.com/severe-drought-forces-panama-canal-to-restrict-number-of-daily-vessel-transits,Normal level is 34 to 36 a day
+E4,Panama Canal drought: cap cut to 24 a day,drought,2023-11-07,2024-08-01,0,,yes,US EIA Today in Energy (Jun 27 2024),https://www.eia.gov/TodayinEnergy/detail.php?id=62408,
+E5,Panama Canal: booking slots raised to 35,recovery,2024-08-01,,0,,partly,US EIA Today in Energy (Jun 27 2024),https://www.eia.gov/TodayinEnergy/detail.php?id=62408,EIA says August 2024 without a day; the 1st is used
+E6,Strait of Hormuz: Iran war halts most shipping,conflict,2026-02-28,,1,Hormuz,yes,Argus (Mar 3 2026),https://www.argusmedia.com/es/news-and-insights/latest-market-news/2795597-hormuz-ship-traffic-down-94pc-since-iran-conflict-began,Tanker transits fell from 50 on Feb 28 to 3 on Mar 1 (JMIC data); still ongoing on PortWatch in Dec 2026
+E7,Suez Canal blocked by Ever Given,blockage,2021-03-23,2021-03-29,0,,no,To confirm,,Six-day blockage; check the dates against a news source
+E8,Russia invades Ukraine,conflict,2022-02-24,,0,,no,To confirm,,Affects Kerch and Bosporus; check against a news source

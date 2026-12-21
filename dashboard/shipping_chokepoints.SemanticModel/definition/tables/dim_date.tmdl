@@ -1,0 +1,95 @@
+/// One row per day.
+table dim_date
+	lineageTag: 5438801d-4595-5cbf-a7aa-a35a1cbb1fbf
+	dataCategory: Time
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4440069a-e4fc-51bb-a710-8145563badf5
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: bc8049b2-99a3-5016-a1ac-686ac37933b0
+		summarizeBy: none
+		sourceColumn: date
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 04cc6634-3143-504e-9f37-958d75109c9d
+		summarizeBy: none
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		formatString: 0
+		lineageTag: d2aaf2ce-e38b-5183-89ae-211ceb4c5caf
+		summarizeBy: none
+		sourceColumn: month
+
+	column month_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 23e1b316-c08c-5bf7-ba17-c57b3ecff70a
+		summarizeBy: none
+		sourceColumn: month_key
+
+	column iso_week
+		dataType: int64
+		formatString: 0
+		lineageTag: e44dc2f4-56d7-5f14-b975-4ecdd0345a78
+		summarizeBy: none
+		sourceColumn: iso_week
+
+	column day_of_week
+		dataType: string
+		lineageTag: 66abbb5c-38ab-57cc-b217-8f4cd97dd4ab
+		summarizeBy: none
+		sourceColumn: day_of_week
+
+	column month_day
+		dataType: string
+		lineageTag: 5015d125-355e-51ea-9f60-705cb11aa21a
+		summarizeBy: none
+		sourceColumn: month_day
+
+	column is_baseline_year
+		dataType: int64
+		formatString: 0
+		lineageTag: d98d7bc1-ee50-5fce-af1e-ce82277209c6
+		summarizeBy: none
+		sourceColumn: is_baseline_year
+
+	column is_event_window
+		dataType: int64
+		formatString: 0
+		lineageTag: d35f6c3e-b1f0-5b9d-b29c-49df4826cc02
+		summarizeBy: none
+		sourceColumn: is_event_window
+
+	column month_start
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: ef9b1e1c-9f45-51f5-ada3-1b5293f9809d
+		summarizeBy: none
+		sourceColumn: month_start
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\dim_date.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"date_key", "date", "year", "month", "month_key", "iso_week", "day_of_week", "month_day", "is_baseline_year", "is_event_window"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"date_key", Int64.Type}, {"date", type date}, {"year", Int64.Type}, {"month", Int64.Type}, {"month_key", Int64.Type}, {"iso_week", Int64.Type}, {"day_of_week", type text}, {"month_day", type text}, {"is_baseline_year", Int64.Type}, {"is_event_window", Int64.Type}}, "en-US"),
+				    WithMonth = Table.AddColumn(Typed, "month_start", each Date.StartOfMonth([date]), type date)
+				in
+				    WithMonth
+

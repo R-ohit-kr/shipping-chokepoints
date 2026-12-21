@@ -1,0 +1,38 @@
+model shipping_chokepoints
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_chokepoint_daily
+ref table fact_port_monthly
+ref table dim_date
+ref table dim_month
+ref table dim_chokepoint
+ref table dim_port
+ref table dim_country
+ref table dim_event
+ref table bridge_event_chokepoint
+ref table ref_brent_daily
+ref table recovery_days
+ref table vessel_type_timing
+ref table rerouting_did
+ref table forecast_daily
+ref table forecast_gap
+ref table anomaly_eval
+ref table country_impact
+ref table port_impact
+ref table port_clusters
+ref table chokepoint_latest
+ref table event_impact
+ref table summary
+ref table _Measures
+
+ref cultureInfo en-US
+

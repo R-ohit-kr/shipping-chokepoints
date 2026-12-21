@@ -1,0 +1,29 @@
+chokepoint_id,chokepoint_name,region,sea,latitude,longitude,alternative_route,coords_source
+chokepoint1,Suez Canal,Middle East and North Africa,Red Sea to Mediterranean,30.59334599,32.43688221,Cape of Good Hope,IMF PortWatch
+chokepoint2,Panama Canal,Central America,Caribbean to Pacific,9.120512367,-79.76723825,Magellan Strait or US rail land bridge,IMF PortWatch
+chokepoint3,Bosporus Strait,Europe,Black Sea to Mediterranean,41.16928167,29.09150126,,IMF PortWatch
+chokepoint4,Bab el-Mandeb Strait,Middle East and North Africa,Red Sea to Gulf of Aden,12.78859715,43.34954476,Cape of Good Hope,IMF PortWatch
+chokepoint5,Malacca Strait,Southeast Asia,Indian Ocean to South China Sea,1.516954817,102.6651061,Sunda or Lombok Strait,IMF PortWatch
+chokepoint6,Strait of Hormuz,Middle East and North Africa,Persian Gulf to Gulf of Oman,26.29685349,56.85984844,None (pipelines only),IMF PortWatch
+chokepoint7,Cape of Good Hope,Sub-Saharan Africa,Atlantic to Indian Ocean,-34.92728556,20.88273666,Suez Canal,IMF PortWatch
+chokepoint8,Gibraltar Strait,Europe,Atlantic to Mediterranean,35.94227416,-5.754895722,,IMF PortWatch
+chokepoint9,Dover Strait,Europe,English Channel to North Sea,51.03022414,1.505839717,,IMF PortWatch
+chokepoint10,Oresund Strait,Europe,North Sea to Baltic,55.50784043,12.85079477,Great Belt,IMF PortWatch
+chokepoint11,Taiwan Strait,East Asia,East China Sea to South China Sea,24.72350972,119.8313644,East of Taiwan,IMF PortWatch
+chokepoint12,Korea Strait,East Asia,Sea of Japan to East China Sea,34.13076811,129.209206,,IMF PortWatch
+chokepoint13,Tsugaru Strait,East Asia,Sea of Japan to Pacific,41.32803599,140.3532743,,IMF PortWatch
+chokepoint14,Luzon Strait,East Asia,South China Sea to Pacific,20.488890710794,121.352295045579,,IMF PortWatch
+chokepoint15,Lombok Strait,Southeast Asia,Indian Ocean to Java Sea,-8.41914514129252,115.801433044024,Malacca Strait,IMF PortWatch
+chokepoint16,Ombai Strait,Southeast Asia,Banda Sea to Savu Sea,-8.39854120024364,125.090981399512,,IMF PortWatch
+chokepoint17,Bohai Strait,East Asia,Bohai Sea to Yellow Sea,38.373044249766,120.900049176636,,IMF PortWatch
+chokepoint18,Torres Strait,Oceania,Coral Sea to Arafura Sea,-9.86253413199954,142.247528743501,,IMF PortWatch
+chokepoint19,Sunda Strait,Southeast Asia,Indian Ocean to Java Sea,-5.96684057041462,105.775219888066,Malacca Strait,IMF PortWatch
+chokepoint20,Makassar Strait,Southeast Asia,Celebes Sea to Java Sea,0.352280586988657,119.257065444388,,IMF PortWatch
+chokepoint21,Magellan Strait,South America,Atlantic to Pacific,-52.6403396677892,-69.5948324606974,Panama Canal,IMF PortWatch
+chokepoint22,Yucatan Channel,Central America,Gulf of Mexico to Caribbean,21.8152541926988,-85.6472792223515,,IMF PortWatch
+chokepoint23,Windward Passage,Caribbean,Atlantic to Caribbean,19.9861871932071,-73.6975398964955,,IMF PortWatch
+chokepoint24,Mona Passage,Caribbean,Atlantic to Caribbean,18.4487355684237,-67.7113544869163,,IMF PortWatch
+chokepoint25,Balabac Strait,Southeast Asia,South China Sea to Sulu Sea,7.413614993177675,117.11462168266297,,IMF PortWatch
+chokepoint26,Bering Strait,Arctic,Pacific to Arctic,65.96648859155934,-165.54982861145731,,IMF PortWatch
+chokepoint27,Mindoro Strait,Southeast Asia,South China Sea to Sulu Sea,12.468315371959248,120.40342787801248,,IMF PortWatch
+chokepoint28,Kerch Strait,Europe,Black Sea to Sea of Azov,45.26676309041701,36.54390169965004,,IMF PortWatch

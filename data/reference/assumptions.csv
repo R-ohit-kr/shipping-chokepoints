@@ -1,0 +1,5 @@
+name,value,unit,source,notes
+cape_detour_extra_days,10,days,IMF blog Red Sea Attacks Disrupt Global Trade (Mar 7 2024),IMF says the Cape route adds about 10 days or more; a fixed number not measured voyages
+baseline_years,2019 and 2022,years,Project choice,2020 and 2021 left out because of Covid
+recovery_threshold_pct,-10,percent vs baseline,Project choice,Recovered when the 28 day average is back within 10% of baseline
+anomaly_threshold_sd,3,robust standard deviations,Project choice,STL remainder below -3 robust SD is a flag

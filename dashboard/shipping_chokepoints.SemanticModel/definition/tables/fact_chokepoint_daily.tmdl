@@ -1,0 +1,79 @@
+/// Ships and estimated tonnes per day, chokepoint and vessel type, with the baseline for that day.
+table fact_chokepoint_daily
+	lineageTag: bcce02cb-5d04-5bea-acb8-126f090c8c55
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8086b712-6cad-5f9e-91ac-d0c92ff9af6c
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column chokepoint_id
+		dataType: string
+		isHidden
+		lineageTag: 22662d42-dfff-5636-9ce4-e1ca98fdcf5e
+		summarizeBy: none
+		sourceColumn: chokepoint_id
+
+	column vessel_type
+		dataType: string
+		lineageTag: 2c83cb5d-5a96-557b-8942-e00f09594e81
+		summarizeBy: none
+		sourceColumn: vessel_type
+
+	column transits
+		dataType: double
+		lineageTag: 898fbbb0-2cf3-5c8d-a8e0-bea36a57d5e2
+		summarizeBy: sum
+		sourceColumn: transits
+
+	column capacity_tonnes
+		dataType: double
+		lineageTag: d7f7692c-e726-56c8-bce0-69b469c3c501
+		summarizeBy: sum
+		sourceColumn: capacity_tonnes
+
+	column baseline_transits
+		dataType: double
+		lineageTag: 2a53a435-6b38-5513-9699-82a04f4acac6
+		summarizeBy: sum
+		sourceColumn: baseline_transits
+
+	column baseline_capacity
+		dataType: double
+		lineageTag: 6e1d67a0-363a-5f6d-9660-216ded1e4067
+		summarizeBy: sum
+		sourceColumn: baseline_capacity
+
+	column transits_7d
+		dataType: double
+		lineageTag: 86febb5c-82a2-5316-ac74-7788a6060587
+		summarizeBy: sum
+		sourceColumn: transits_7d
+
+	column baseline_7d
+		dataType: double
+		lineageTag: f715e66b-679c-5282-a204-8741d3b95ff6
+		summarizeBy: sum
+		sourceColumn: baseline_7d
+
+	column 'Ship type'
+		dataType: string
+		lineageTag: a55774e2-a55f-59e7-8968-f379b68316a0
+		summarizeBy: none
+		sourceColumn: Ship type
+
+	partition fact_chokepoint_daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\fact_chokepoint_daily.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"date_key", "chokepoint_id", "vessel_type", "transits", "capacity_tonnes", "baseline_transits", "baseline_capacity", "transits_7d", "baseline_7d"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"date_key", Int64.Type}, {"chokepoint_id", type text}, {"vessel_type", type text}, {"transits", type number}, {"capacity_tonnes", type number}, {"baseline_transits", type number}, {"baseline_capacity", type number}, {"transits_7d", type number}, {"baseline_7d", type number}}, "en-US"),
+				    Named = Table.AddColumn(Typed, "Ship type", each Record.FieldOrDefault([container="Container", dry_bulk="Dry bulk", general_cargo="General cargo", roro="Car carriers", tanker="Tanker"], [vessel_type], [vessel_type]), type text)
+				in
+				    Named
+

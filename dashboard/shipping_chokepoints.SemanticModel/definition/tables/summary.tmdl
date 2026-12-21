@@ -1,0 +1,39 @@
+/// One headline per business question.
+table summary
+	lineageTag: 174dfc6b-38e7-5086-9339-d192c94a697a
+
+	column question
+		dataType: string
+		lineageTag: 0f0337cd-1553-50d5-b5d0-c978363055df
+		summarizeBy: none
+		sourceColumn: question
+
+	column business_question
+		dataType: string
+		lineageTag: 7e9d33cd-9b98-59d8-846a-c08c4c468fc6
+		summarizeBy: none
+		sourceColumn: business_question
+
+	column headline
+		dataType: string
+		lineageTag: e82d0be4-2967-5877-bd5f-4cb3bf2ce62c
+		summarizeBy: none
+		sourceColumn: headline
+
+	column detail_file
+		dataType: string
+		lineageTag: 3f8ad439-948c-5b08-a0da-d8fb4d0f73d3
+		summarizeBy: none
+		sourceColumn: detail_file
+
+	partition summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"question", "business_question", "headline", "detail_file"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"question", type text}, {"business_question", type text}, {"headline", type text}, {"detail_file", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,5 @@
+event_id,event,chokepoint,first_flag_date,days_after_start,flags_in_window,false_flags_per_year_here,level_alert_date,level_alert_days_after_start,false_level_alerts_per_year_here
+E2,Red Sea,Bab el-Mandeb Strait,2024-01-14,30.0,2,10.5,2024-01-16,32.0,0.61
+E2,Red Sea,Suez Canal,,,0,11.0,,,9.57
+E3,Panama,Panama Canal,,,0,11.4,,,0.0
+E6,Hormuz,Strait of Hormuz,,,0,26.3,2026-03-03,3.0,0.95

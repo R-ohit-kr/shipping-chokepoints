@@ -1,0 +1,99 @@
+/// Shock events; study_anchor = 1 marks the three studied.
+table dim_event
+	lineageTag: 80461bc8-fb9c-5f5a-a7c4-83370496501e
+
+	column event_id
+		dataType: string
+		isHidden
+		lineageTag: f55262c3-5189-5c3e-b75d-cc2adfef44f7
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event_name
+		dataType: string
+		lineageTag: 1106139b-9d9e-546f-945d-a68a02044c96
+		summarizeBy: none
+		sourceColumn: event_name
+
+	column event_type
+		dataType: string
+		lineageTag: 25aca11f-5453-5fb5-a41b-0d57b4135a24
+		summarizeBy: none
+		sourceColumn: event_type
+
+	column start_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: f0a94ba5-3135-5cd7-a397-376de29183cd
+		summarizeBy: none
+		sourceColumn: start_date
+
+	column end_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: caaa1bc6-00b5-580a-8478-8a4b32aa90af
+		summarizeBy: none
+		sourceColumn: end_date
+
+	column study_anchor
+		dataType: int64
+		formatString: 0
+		lineageTag: 9224782d-a188-56d4-ac17-7e09e29daeb4
+		summarizeBy: none
+		sourceColumn: study_anchor
+
+	column short_name
+		dataType: string
+		lineageTag: bf416175-c61a-57b6-a656-632a434dd67c
+		summarizeBy: none
+		sourceColumn: short_name
+
+	column date_checked
+		dataType: string
+		lineageTag: 1870f90a-3fa0-5794-b6dd-dd086af65fcc
+		summarizeBy: none
+		sourceColumn: date_checked
+
+	column source_name
+		dataType: string
+		lineageTag: 1fef345d-ade6-53f9-af99-6662b5bc0cc3
+		summarizeBy: none
+		sourceColumn: source_name
+
+	column source_url
+		dataType: string
+		lineageTag: 6840a8d6-a501-52b3-a005-e3ed983ad05c
+		summarizeBy: none
+		sourceColumn: source_url
+
+	column notes
+		dataType: string
+		lineageTag: e25b60a2-6938-55da-8b00-24dcb0481f63
+		summarizeBy: none
+		sourceColumn: notes
+
+	column port_window_start
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: cde770ee-4c20-5b91-bd97-d937d495e7be
+		summarizeBy: none
+		sourceColumn: port_window_start
+
+	column port_window_end
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 5df65825-03e3-5348-b1b9-68d59bfe97ba
+		summarizeBy: none
+		sourceColumn: port_window_end
+
+	partition dim_event = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\dashboard\data\dim_event.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"event_id", "event_name", "event_type", "start_date", "end_date", "study_anchor", "short_name", "date_checked", "source_name", "source_url", "notes", "port_window_start", "port_window_end"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"event_name", type text}, {"event_type", type text}, {"start_date", type date}, {"end_date", type date}, {"study_anchor", Int64.Type}, {"short_name", type text}, {"date_checked", type text}, {"source_name", type text}, {"source_url", type text}, {"notes", type text}, {"port_window_start", type date}, {"port_window_end", type date}}, "en-US")
+				in
+				    Typed
+
